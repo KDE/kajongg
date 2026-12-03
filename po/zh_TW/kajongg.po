@@ -5,20 +5,20 @@
 # Jeff Huang <s8321414@gmail.com>, 2017.
 # Frank Weng (a.k.a. Franklin) <franklin at goodhorse dot idv dot tw>, 2009, 2010.
 # pan93412 <pan93412@gmail.com>, 2019.
-# SPDX-FileCopyrightText: 2023, 2025 Kisaragi Hiu <mail@kisaragi-hiu.com>
+# SPDX-FileCopyrightText: 2023, 2025-2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kmj\n"
 "Report-Msgid-Bugs-To: wolfgang@rohdewald.de\n"
 "POT-Creation-Date: 2026-11-08 00:10+0000\n"
-"PO-Revision-Date: 2025-09-25 01:53+0900\n"
+"PO-Revision-Date: 2026-12-02 17:30+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 msgctxt "kajongg"
@@ -217,10 +217,8 @@ msgid ""
 msgstr "您確定要刪除遊戲編號 <numid>%1</numid>？這動作無法取消。"
 
 #: src/guiutil.py:132
-#, fuzzy
-#| msgid "Kajongg"
 msgid "kajongg"
-msgstr "Kajongg"
+msgstr "kajongg"
 
 #: src/guiutil.py:134 src/kdestub.py:120 src/kdestub.py:121 src/kdestub.py:123
 msgid "Kajongg"
@@ -1131,11 +1129,11 @@ msgstr "標準旋轉"
 
 #: src/predefined.py:152
 msgid "Discard tiles ordered"
-msgstr ""
+msgstr "丟掉牌張，順序"
 
 #: src/predefined.py:154
 msgid "Discard tiles ordered from top left"
-msgstr ""
+msgstr "丟掉牌張，從左上排序"
 
 #: src/predefined.py:156
 msgid "Leave holes for claimed discards"
