@@ -277,7 +277,7 @@ msgstr "开始新表"
 
 #: src/kajongg.py:89
 msgid "join TABLE"
-msgstr ""
+msgstr "加入TABLE"
 
 #: src/kajongg.py:90
 msgid "use RULESET without asking"
