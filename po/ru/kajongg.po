@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: wolfgang@rohdewald.de\n"
 "POT-Creation-Date: 2026-11-08 02:54+0000\n"
-"PO-Revision-Date: 2026-11-08 07:47+0200\n"
+"PO-Revision-Date: 2026-12-19 09:15+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Basealt Translation Team\n"
 "Language: ru\n"
@@ -1289,7 +1289,7 @@ msgstr "Четыре конга"
 
 #: src/predefined.py:216 src/predefined.py:430
 msgid "Three Great Scholars"
-msgstr "Трое великих ученых"
+msgstr "Трое великих учёных"
 
 #: src/predefined.py:217 src/predefined.py:337
 msgid "3 Pungs or Kongs of dragons"
