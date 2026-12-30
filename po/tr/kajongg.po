@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: wolfgang@rohdewald.de\n"
 "POT-Creation-Date: 2026-11-08 00:10+0000\n"
-"PO-Revision-Date: 2026-11-23 17:44+0300\n"
+"PO-Revision-Date: 2026-12-29 21:05+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 msgctxt "kajongg"
 msgid "Game"
@@ -40,7 +40,7 @@ msgstr "<filename>%1</filename> dosyası geçerli SVG içermiyor"
 #: src/backgroundselector.py:107
 msgctxt "BackgroundSelector"
 msgid "Preview"
-msgstr "Ön  İzleme"
+msgstr "Ön İzleme"
 
 #: src/backgroundselector.py:108
 msgctxt "BackgroundSelector"
@@ -108,7 +108,7 @@ msgstr "Taş gölgelerini göster"
 
 #: src/configdialog.py:50
 msgid "Rearrange undisclosed tiles to melds"
-msgstr "Gizli tutulmuş taşları birleşimlere yeniden düzenle"
+msgstr "Kapalı taşları birleşimlere göre yeniden düzenle"
 
 #: src/configdialog.py:53
 msgid "Show only possible actions"
@@ -116,7 +116,7 @@ msgstr "Yalnızca olası eylemleri göster"
 
 #: src/configdialog.py:56
 msgid "Propose what to do"
-msgstr "Ne yapılacağını teklif et"
+msgstr "Ne yapılacağını öner"
 
 #: src/configdialog.py:62
 msgid "Animation speed:"
@@ -141,7 +141,7 @@ msgstr "Taşlar"
 
 #: src/configdialog.py:109
 msgid "Backgrounds"
-msgstr "Zeminler"
+msgstr "Arka Planlar"
 
 #: src/deferredutil.py:272 src/deferredutil.py:436
 msgid "The game server lost connection to player %1"
@@ -172,7 +172,7 @@ msgstr "belirtilmemiş"
 
 #: src/game.py:404
 msgid "Score computed manually"
-msgstr "Skor elle hesaplandı"
+msgstr "Puan elle hesaplandı"
 
 #: src/game.py:502
 msgid "Player %1 not known"
@@ -276,7 +276,7 @@ msgstr "tanıtım kipinde başlat"
 
 #: src/kajongg.py:87
 msgid "login to HOST"
-msgstr "İSTEMCİ’ye oturum aç"
+msgstr "SUNUCU’da oturum aç"
 
 #: src/kajongg.py:88
 msgid "start new TABLE"
@@ -353,7 +353,7 @@ msgstr "&Varsayılanlar"
 #: src/kdestub.py:352
 msgctxt "@action:inmenu"
 msgid "Show St&atusbar"
-msgstr "Araç Ç&ubuğunu Göster"
+msgstr "&Durum Çubuğunu Göster"
 
 #: src/kdestub.py:358
 msgctxt "@action:inmenu"
@@ -473,7 +473,7 @@ msgid ""
 "Please use <a href=\"https://bugs.kde.org\">https://bugs.kde.org</a> to "
 "report bugs."
 msgstr ""
-"Hata ayıklamak için <a href=\"https://bugs.kde.org\">https://bugs.kde.org</"
+"Hata bildirmek için <a href=\"https://bugs.kde.org\">https://bugs.kde.org</"
 "a> adresini kullanın."
 
 #: src/kdestub.py:1115
@@ -498,7 +498,7 @@ msgstr "%1 yerel sunucusu çalıştırılmaya çalışılıyor"
 
 #: src/login.py:188 src/login.py:637
 msgid "removed stale socket <filename>%1</filename>"
-msgstr "eskimiş <filename>%1</filename> soketini kaldır"
+msgstr "eskimiş <filename>%1</filename> soketi kaldırıldı"
 
 #: src/login.py:208
 msgid "started the local kajongg server: pid=<numid>%1</numid> %2"
@@ -571,17 +571,17 @@ msgstr "Lütfen yeniden deneyin"
 #: src/mainwindow.py:486
 msgctxt "@action:inmenu"
 msgid "&Score Manual Game"
-msgstr "&Elden Oyun Puanla"
+msgstr "&Elle Oynanan Oyunu Puanla"
 
 #: src/mainwindow.py:488
 msgctxt "@action:intoolbar"
 msgid "Manual Game"
-msgstr "Elle Oyun"
+msgstr "Elle Oynanan Oyun"
 
 #: src/mainwindow.py:491
 msgctxt "kajongg @info:tooltip"
 msgid "&Score a manual game."
-msgstr "&Elle oyun puanla"
+msgstr "&Elle oynanan oyunu puanla."
 
 #: src/mainwindow.py:493
 msgctxt "@action:intoolbar"
@@ -601,7 +601,7 @@ msgstr "Oyunu &İptal Et"
 #: src/mainwindow.py:502
 msgctxt "kajongg @info:tooltip"
 msgid "Abort the current game."
-msgstr "Mevcut oyun hakkında."
+msgstr "Geçerli oyunu iptal edin."
 
 #: src/mainwindow.py:504
 msgctxt "@action:inmenu"
@@ -616,7 +616,7 @@ msgstr "&Oyuncular"
 #: src/mainwindow.py:510
 msgctxt "kajongg @info:tooltip"
 msgid "define your players."
-msgstr "oyuncularınız tanımlayın."
+msgstr "Oyuncularınızı tanımlayın."
 
 #: src/mainwindow.py:512
 msgctxt "@action:intoolbar"
@@ -651,7 +651,7 @@ msgstr "T&am Ekran Kipi"
 #: src/mainwindow.py:530
 msgctxt "kajongg @action:inmenu"
 msgid "&Score Table"
-msgstr "&Skor Tablosu"
+msgstr "&Puan Tablosu"
 
 #: src/mainwindow.py:532
 msgctxt "kajongg @action:intoolbar"
@@ -784,21 +784,20 @@ msgstr "O"
 #: src/message.py:418
 msgid "discarding %1 and declaring Original Call makes this hand unwinnable"
 msgstr ""
-"%1 ögesini atmak ve Asıl Çağrı ilan etmek bu eli kazanılamaz hale getirir"
+"%1 taşını atmak ve Asıl Çağrı ilan etmek bu eli kazanılamaz duruma getirir"
 
 #: src/message.py:422
 msgid ""
 "Discard a tile, declaring Original Call meaning you need only one tile to "
 "complete the hand and will not alter the hand in any way (except bonus tiles)"
 msgstr ""
-"Bir taşı çıkar, Asıl Çağrı ilan etmek eli bitirmek için bir taşa "
-"gereksiniminiz olduğunu ve eli artık değiştirmeyeceğinizi belirtir (bonus "
-"taşlar hariç)"
+"Bir taş at, Asıl Çağrı ilan etmek eli bitirmek için bir taşa gereksiniminiz "
+"olduğunu ve eli artık değiştirmeyeceğinizi belirtir (bonus taşlar hariç)"
 
 #: src/message.py:447
 msgctxt "kajongg"
 msgid "Discard"
-msgstr "Çıkar"
+msgstr "At"
 
 #: src/message.py:448
 msgctxt "kajongg game dialog:Key for Discard"
@@ -807,15 +806,15 @@ msgstr "D"
 
 #: src/message.py:465
 msgid "discarding %1 violates Original Call"
-msgstr "%1 ögesini çıkarmak Asıl Çağrıyı ihlal eder"
+msgstr "%1 taşını atmak Asıl Çağrıyı ihlal eder"
 
 #: src/message.py:468
 msgid "discarding %1 is Dangerous Game"
-msgstr "%1 çıkarmak Tehlikeli Oyundur"
+msgstr "%1 taşını atmak Tehlikeli Oyundur"
 
 #: src/message.py:471
 msgid "discard the least useful tile"
-msgstr "en işe yaramaz taşı çıkar"
+msgstr "en işe yaramaz taşı at"
 
 #: src/message.py:551
 msgid "%1 is not ready to start the game"
@@ -879,7 +878,7 @@ msgstr "%1 bulunamadı, öntanımlı kullanılıyor"
 
 #: src/mjresource.py:131
 msgid "unknown name"
-msgstr "bilinmeyen isim"
+msgstr "bilinmeyen ad"
 
 #: src/mjresource.py:132
 msgid "unknown author"
@@ -974,14 +973,14 @@ msgstr "Kazanan, duvarın canlı ucundan aldığı son taş ile Mah Jong dedi"
 
 #: src/predefined.py:50
 msgid "Last Tile is Last Tile of Wall Discarded"
-msgstr "Son Taş Çıkarılan Duvarın son Taşı"
+msgstr "Son Taş, Duvarın Atılan Son Taşıdır"
 
 #: src/predefined.py:52
 msgid ""
 "Winner said Mah Jong by claiming the last tile taken from the living end of "
 "the wall, discarded by another player"
 msgstr ""
-"Kazanan başka bir oyuncu tarafından çıkarılan son taşı duvarın canlı ucundan "
+"Kazanan başka bir oyuncu tarafından atılan son taşı duvarın canlı ucundan "
 "alarak Mah Jong dedi"
 
 #: src/predefined.py:55
@@ -1006,9 +1005,9 @@ msgid ""
 "she needs only one tile to complete the hand and announces she will not "
 "alter the hand in any way (except bonus tiles)"
 msgstr ""
-"İlk çıkarmadan önce, oyuncu bir Asıl Çağrı ilan edebilir, bunun anlamı eli "
-"bitirmesine tek taşın kaldığıdır ve eli hiçbir şekilde değiştirmeyecektir "
-"(bonus taşlar hariç)"
+"İlk taş atılmadan önce, oyuncu bir Asıl Çağrı ilan edebilir, bunun anlamı "
+"eli bitirmesine tek taşın kaldığıdır ve eli hiçbir şekilde "
+"değiştirmeyecektir (bonus taşlar hariç)"
 
 #: src/predefined.py:65
 msgid "Dangerous Game"
@@ -1051,8 +1050,7 @@ msgstr "Dünya Kutsaması"
 #: src/predefined.py:79
 msgid ""
 "South, West or North says Mah Jong with the first tile discarded by East"
-msgstr ""
-"Güney, Batı veya Kuzey, Doğu tarafından çıkarılan ilk taşla Mah Jong der"
+msgstr "Güney, Batı veya Kuzey, Doğu tarafından atılan ilk taşla Mah Jong der"
 
 #: src/predefined.py:81
 msgid "East won nine times in a row"
@@ -1060,18 +1058,19 @@ msgstr "Doğu dokuz kere üst üste kazandı"
 
 #: src/predefined.py:82
 msgid "If that happens, East gets a limit score and the winds rotate"
-msgstr "Bu gerçekleşirse, Doğu sınır skoru alır ve rüzgârlar döner"
+msgstr "Bu gerçekleşirse, Doğu sınır puanı alır ve rüzgârlar döner"
 
 #: src/predefined.py:87
 msgid ""
 "False Naming of Discard, Claimed for Mah Jongg and False Declaration of Mah "
 "Jongg"
 msgstr ""
-"Yanlış İsimlendirilen Çıkarma, Mah Jongg ilanı ve Yanlış Mah Jongg İlanı"
+"Atılan Taşın Adını Yanlış Söyleme, Mah Jongg için Talep Edildi ve Yanlış Mah "
+"Jongg İlanı"
 
 #: src/predefined.py:93
 msgid "Own Flower and Own Season"
-msgstr "Kendi Çiçeği ve Kendi Sezonu"
+msgstr "Kendi Çiçeği ve Kendi Mevsimi"
 
 #: src/predefined.py:96
 msgid "All Flowers"
@@ -1103,7 +1102,7 @@ msgstr "Mah Jongg için Gerekli Puanlar"
 
 #: src/predefined.py:118
 msgid "Minimum number of doubles needed for Mah Jongg"
-msgstr "Mah Jongg için gerekli asgari çiftler"
+msgstr "Mah Jongg için gereken en az katlama sayısı"
 
 #: src/predefined.py:121
 msgid "Points for a Limit Hand"
@@ -1119,7 +1118,7 @@ msgstr "Üst puan sınırı olmadan oyna"
 
 #: src/predefined.py:128
 msgid "Claim Timeout"
-msgstr "Zaman Aşımı İste"
+msgstr "Talep Zaman Aşımı"
 
 #: src/predefined.py:132
 msgid "Size of Kong Box"
@@ -1139,15 +1138,15 @@ msgstr "Bonus taşlar şans etkenini artırır"
 
 #: src/predefined.py:138
 msgid "Minimum number of rounds in game"
-msgstr "Oyundaki asgari el sayısı"
+msgstr "Oyundaki en az tur sayısı"
 
 #: src/predefined.py:142
 msgid "number of allowed chows"
-msgstr "izin verilen nevale sayısı"
+msgstr "izin verilen chow sayısı"
 
 #: src/predefined.py:143
 msgid "The number of chows a player may build"
-msgstr "Oyuncunun inşa edebileceği nevale sayısı"
+msgstr "Oyuncunun oluşturabileceği chow sayısı"
 
 #: src/predefined.py:145
 msgid "must declare calling hand"
@@ -1163,27 +1162,27 @@ msgstr "Standart Dönüş"
 
 #: src/predefined.py:152
 msgid "Discard tiles ordered"
-msgstr "Sıralı taşları at"
+msgstr "Taşları sıralı at"
 
 #: src/predefined.py:154
 msgid "Discard tiles ordered from top left"
-msgstr "Sol üstten sıralı taşları at"
+msgstr "Taşları sol üstten başlayarak sıralı at"
 
 #: src/predefined.py:156
 msgid "Leave holes for claimed discards"
-msgstr "Talep edilen atıklar için delikler bırak"
+msgstr "Talep edilen atılmış taşların yerini boş bırak"
 
 #: src/predefined.py:159
 msgid ""
 "Only when discarding tiles ordered: Do not place the next discard where the "
 "claimed discard was"
 msgstr ""
-"Yalnızca sıralı taşları atarken: Bir sonraki atılan parçayı, atıldığı talep "
-"edilen yere koymayın."
+"Yalnızca taşlar sıralı atılırken: Sonraki atılan taş, talep edilen taşın "
+"eski yerine konmaz"
 
 #: src/predefined.py:168
 msgid "Last Tile Completes Pair of 2..8"
-msgstr "Son Taş 2..8 Çiftini Tamamlar"
+msgstr "Son Taş 2‥8 Çiftini Tamamlar"
 
 #: src/predefined.py:172
 msgid "Last Tile Completes Pair of Terminals or Honors"
@@ -1195,7 +1194,7 @@ msgstr "Son Taş Tek Muhtemel Taş"
 
 #: src/predefined.py:179
 msgid "Won with Last Tile Taken from Wall"
-msgstr "Duvardan Alınan Son Döşeme ile Kazandı"
+msgstr "Duvardan Alınan Son Taş ile Kazandı"
 
 #: src/predefined.py:184
 msgid "Zero Point Hand"
@@ -1203,7 +1202,7 @@ msgstr "Sıfır Puan Eli"
 
 #: src/predefined.py:185
 msgid "The hand has 0 basis points excluding bonus tiles"
-msgstr "Elde bonus döşemeler hariç 0 esas puan var"
+msgstr "Elde bonus taşlar hariç 0 esas puan var"
 
 #: src/predefined.py:186
 msgid "No Chow"
@@ -1299,11 +1298,11 @@ msgstr "4 Pung veya rüzgâr Kong’ları"
 
 #: src/predefined.py:221
 msgid "Imperial Jade"
-msgstr "İmparatorluk Şıllığı"
+msgstr "İmparatorluk Yeşimi"
 
 #: src/predefined.py:222
 msgid "Only green tiles: Green dragon and Bamboo 2,3,4,6,8"
-msgstr "Yalnızca yeşil döşemeler: Yeşil ejder ve Bambu 2,3,4,6,8"
+msgstr "Yalnızca yeşil taşlar: Yeşil ejder ve Bambu 2,3,4,6,8"
 
 #: src/predefined.py:223
 msgid "Gathering the Plum Blossom from the Roof"
@@ -1347,7 +1346,7 @@ msgstr ""
 
 #: src/predefined.py:246
 msgid "Thirteen Orphans"
-msgstr "Onüç Yetim"
+msgstr "On Üç Yetim"
 
 #: src/predefined.py:247
 msgid ""
@@ -1367,7 +1366,7 @@ msgstr "Kendi Rüzgârının Pung/Kong’ları"
 
 #: src/predefined.py:256
 msgid "Pung/Kong of Round Wind"
-msgstr "Halka Rüzgârın Pung/Kong’u"
+msgstr "Tur Rüzgârının Pung/Kong’u"
 
 #: src/predefined.py:260
 msgid "Exposed Kong"
@@ -1423,7 +1422,7 @@ msgstr "Kendi Rüzgârının Çifti"
 
 #: src/predefined.py:299
 msgid "Pair of Round Wind"
-msgstr "Halka Rüzgâr Çifti"
+msgstr "Tur Rüzgârı Çifti"
 
 #: src/predefined.py:301
 msgid "Pair of Dragons"
@@ -1435,7 +1434,7 @@ msgstr "Çiçek"
 
 #: src/predefined.py:307
 msgid "Season"
-msgstr "Sezon"
+msgstr "Mevsim"
 
 #: src/predefined.py:316
 msgid "Classical Chinese DMJL"
@@ -1443,7 +1442,7 @@ msgstr "Klasik Çin DMJL"
 
 #: src/predefined.py:322
 msgid "Classical Chinese as defined by the Deutsche Mah Jongg Liga (DMJL) e.V."
-msgstr "Alman Mah-Jongg Ligince tanımlanan şekilde Klasik Çince (DMJL) e.V."
+msgstr "Alman Mah-Jongg Ligince tanımlanan şekilde Klasik Çin (DMJL) e.V."
 
 #: src/predefined.py:329
 msgid "Squirming Snake"
@@ -1483,11 +1482,11 @@ msgstr "Büyük Dört Neşe"
 
 #: src/predefined.py:347
 msgid "False Naming of Discard, Claimed for Chow"
-msgstr "Yanlış Çıkarma İsimlendirmesi, Chow talep edildi"
+msgstr "Atılan Taşın Adını Yanlış Söyleme, Chow için Talep Edildi"
 
 #: src/predefined.py:350
 msgid "False Naming of Discard, Claimed for Pung/Kong"
-msgstr "Yanlış Çıkarma İsimlendirmesi, Pung/Kong talep edildi"
+msgstr "Atılan Taşın Adını Yanlış Söyleme, Pung/Kong için Talep Edildi"
 
 #: src/predefined.py:353 src/predefined.py:444 src/predefined.py:556
 msgid "False Declaration of Mah Jongg by One Player"
@@ -1503,7 +1502,7 @@ msgstr "Üç Oyuncu tarafından yanlış Mah Jongg ilan edildi"
 
 #: src/predefined.py:362 src/predefined.py:447 src/predefined.py:559
 msgid "False Naming of Discard, Claimed for Mah Jongg"
-msgstr "Yanlış Çıkarma İsimlendirme, Mah Jongg için talep edildi"
+msgstr "Atılan Taşın Adını Yanlış Söyleme, Mah Jongg için Talep Edildi"
 
 #: src/predefined.py:371
 msgid "Classical Chinese BMJA"
@@ -1511,7 +1510,7 @@ msgstr "Klasik Çin BMJA"
 
 #: src/predefined.py:377
 msgid "Classical Chinese as defined by the British Mah-Jong Association"
-msgstr "İngiliz Mah-Jong Birliğiyle tanımlanan şekliyle Klasik Çince"
+msgstr "İngiliz Mah-Jong Birliğince tanımlandığı biçimiyle Klasik Çin"
 
 #: src/predefined.py:392 src/predefined.py:532
 msgid "Original Call"
@@ -1536,7 +1535,7 @@ msgstr "Kıvrılan Yılan"
 #: src/predefined.py:401
 msgid ""
 "Pair of 1s and a run from 2 to 9 in the same suit with each of the winds"
-msgstr "1’ler çifti ve rüzgârların her biriyle aynı takımda 2’den 9’a koşu"
+msgstr "1’ler çifti ve rüzgârların her biriyle aynı takımda 2’den 9’a dizi"
 
 #: src/predefined.py:403
 msgid "Triple Knitting"
@@ -1565,7 +1564,7 @@ msgstr "Tüm onur taşı çiftleri"
 
 #: src/predefined.py:409
 msgid "7 pairs of 1s/9s/Winds/Dragons"
-msgstr "7 çift 1ler/9lar/Rüzglar/Ejderhalar"
+msgstr "7 çift 1’ler/9’lar/Rüzgârlar/Ejderhalar"
 
 #: src/predefined.py:412 src/predefined.py:536
 msgid "Own Flower"
@@ -1573,7 +1572,7 @@ msgstr "Kendi Çiçeği"
 
 #: src/predefined.py:413 src/predefined.py:537
 msgid "Own Season"
-msgstr "Kendi Sezonu"
+msgstr "Kendi Mevsimi"
 
 #: src/predefined.py:425
 msgid "Buried Treasure"
@@ -1601,7 +1600,7 @@ msgstr "13 Benzersiz Harika"
 
 #: src/predefined.py:441 src/predefined.py:553
 msgid "False Naming of Discard, Claimed for Chow/Pung/Kong"
-msgstr "Çıkarmanın Yanlış İsimlendirilmesi, Chow/Pung/Kong için talep edildi"
+msgstr "Atılan Taşın Adını Yanlış Söyleme, Chow/Pung/Kong için Talep Edildi"
 
 #: src/predefined.py:451
 msgid "Calling for Only Honors"
@@ -1609,7 +1608,7 @@ msgstr "Yalnızca Onur Taşları Çağrısı"
 
 #: src/predefined.py:455
 msgid "Calling for Wriggling Snake"
-msgstr "Kıvrılan YIlan Çağrısı"
+msgstr "Kıvrılan Yılan Çağrısı"
 
 #: src/predefined.py:459
 msgid "Calling for Triple Knitting"
@@ -1625,7 +1624,7 @@ msgstr "Örgü Çağrısı"
 
 #: src/predefined.py:470
 msgid "Calling for Imperial Jade"
-msgstr "İmparatorluk Atı Çağrısı"
+msgstr "İmparatorluk Yeşimi Çağrısı"
 
 #: src/predefined.py:474
 msgid "Calling for The 13 Unique Wonders"
@@ -1687,7 +1686,7 @@ msgstr "puanlar"
 #: src/rule.py:50
 msgctxt "kajongg"
 msgid "doubles"
-msgstr "çiftler"
+msgstr "katlamalar"
 
 #: src/rule.py:51
 msgctxt "kajongg"
@@ -1702,12 +1701,12 @@ msgstr "%1 puan"
 #: src/rule.py:93
 msgctxt "Kajongg"
 msgid "%1 doubles"
-msgstr "%1 çiftler"
+msgstr "%1 katlama"
 
 #: src/rule.py:98
 msgctxt "Kajongg"
 msgid "%1 limits"
-msgstr "%1 sınırlar"
+msgstr "%1 sınır"
 
 #: src/rule.py:366
 msgid "Meld Rules"
@@ -1758,7 +1757,7 @@ msgstr "Seçenekler"
 
 #: src/rule.py:377
 msgid "Here we have several special game related options"
-msgstr "Burda oyunla ilgili çeşitli seçenekler mevcut"
+msgstr "Burada oyunla ilgili çeşitli seçenekler mevcut"
 
 #: src/rule.py:378
 msgid "Penalties"
@@ -1877,7 +1876,7 @@ msgstr "Ödemeler"
 #: src/scoringdialog.py:300
 msgctxt "kajongg"
 msgid "Balance"
-msgstr "Denge"
+msgstr "Bakiye"
 
 #: src/scoringdialog.py:300
 msgctxt "kajongg"
@@ -1925,7 +1924,7 @@ msgstr "Ceza"
 
 #: src/scoringdialog.py:692
 msgid "Offense:"
-msgstr "Saldırı:"
+msgstr "İhlal:"
 
 #: src/scoringdialog.py:699
 msgid "Total Penalty"
@@ -2217,7 +2216,7 @@ msgstr "çiçek"
 #: src/tile.py:284
 msgctxt "kajongg"
 msgid "season"
-msgstr "sezon"
+msgstr "mevsim"
 
 #: src/tile.py:290
 msgctxt "kajongg"
