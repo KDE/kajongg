@@ -1,0 +1,2366 @@
+# Latvian translation for kajongg.
+# This file is distributed under the same license as the kajongg package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kajongg\n"
+"Report-Msgid-Bugs-To: wolfgang@rohdewald.de\n"
+"POT-Creation-Date: 2026-11-08 02:54+0000\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+msgctxt "kajongg"
+msgid "Game"
+msgstr "Spēle"
+
+msgid "View"
+msgstr "Skats"
+
+msgid "Toolbar"
+msgstr "Rīkjosla"
+
+#: src/background.py:71 src/tileset.py:48
+msgid "file <filename>%1</filename> contains no valid SVG"
+msgstr "datne <filename>%1</filename> nesatur derīgu SVG"
+
+#: src/backgroundselector.py:107
+msgctxt "BackgroundSelector"
+msgid "Preview"
+msgstr "Priekšskatījums"
+
+#: src/backgroundselector.py:108
+msgctxt "BackgroundSelector"
+msgid "Properties"
+msgstr "Īpašības"
+
+#: src/backgroundselector.py:109
+msgctxt "BackgroundSelector"
+msgid "Author:"
+msgstr "Autors:"
+
+#: src/backgroundselector.py:110
+msgctxt "BackgroundSelector"
+msgid "Contact:"
+msgstr "Kontakts:"
+
+#: src/backgroundselector.py:111
+msgctxt "BackgroundSelector"
+msgid "Description:"
+msgstr "Apraksts:"
+
+#: src/board.py:335
+msgctxt "kajongg:arrow keys hjkl like in konqueror"
+msgid "hjklHJKL"
+msgstr "hjklHJKL"
+
+#: src/board.py:385
+msgid "Choose from"
+msgstr "Izvēlēties no"
+
+#: src/chat.py:51
+msgid "Time"
+msgstr "Laiks"
+
+#: src/chat.py:51 src/playerlist.py:90
+msgid "Player"
+msgstr "Spēlētājs"
+
+#: src/chat.py:51
+msgid "Message"
+msgstr "Ziņojums"
+
+#: src/chat.py:125
+msgid "Chat on table %1 at %2"
+msgstr "Tērzēšana pie galda %1 %2"
+
+#: src/client.py:69
+msgctxt "table status"
+msgid "Suspended"
+msgstr "Apturēts"
+
+#: src/client.py:74
+msgctxt "table status"
+msgid "Running"
+msgstr "Notiek"
+
+#: src/client.py:75
+msgctxt "table status"
+msgid "New"
+msgstr "Jauns"
+
+#: src/configdialog.py:47
+msgid "Show tile shadows"
+msgstr "Rādīt kauliņu ēnas"
+
+#: src/configdialog.py:50
+msgid "Rearrange undisclosed tiles to melds"
+msgstr "Pārkārtot neatklātos kauliņus kombinācijās"
+
+#: src/configdialog.py:53
+msgid "Show only possible actions"
+msgstr "Rādīt tikai iespējamās darbības"
+
+#: src/configdialog.py:56
+msgid "Propose what to do"
+msgstr "Ieteikt, ko darīt"
+
+#: src/configdialog.py:62
+msgid "Animation speed:"
+msgstr "Animācijas ātrums:"
+
+#: src/configdialog.py:66
+msgid "Use sounds if available"
+msgstr "Izmantot skaņas, ja pieejamas"
+
+#: src/configdialog.py:69
+msgid "Let others hear my voice"
+msgstr "Ļaut citiem dzirdēt manu balsi"
+
+#: src/configdialog.py:103
+msgctxt "kajongg"
+msgid "Play"
+msgstr "Spēlēt"
+
+#: src/configdialog.py:106
+msgid "Tiles"
+msgstr "Kauliņi"
+
+#: src/configdialog.py:109
+msgid "Backgrounds"
+msgstr "Foni"
+
+#: src/deferredutil.py:272 src/deferredutil.py:436
+msgid "The game server lost connection to player %1"
+msgstr "Spēles serveris zaudēja savienojumu ar spēlētāju %1"
+
+#: src/deferredutil.py:275
+msgid ""
+"Error for player %1: %2\n"
+"%3"
+msgstr ""
+"Kļūda spēlētājam %1: %2\n"
+"%3"
+
+#: src/differ.py:72
+msgctxt "Kajongg"
+msgid "Rule"
+msgstr "Noteikums"
+
+#: src/differ.py:127
+msgctxt "@title:window"
+msgid "Compare"
+msgstr "Salīdzināt"
+
+#: src/differ.py:170 src/differ.py:172
+msgctxt "Kajongg-Rule"
+msgid "not defined"
+msgstr "nav definēts"
+
+#: src/game.py:404
+msgid "Score computed manually"
+msgstr "Punkti aprēķināti manuāli"
+
+#: src/game.py:502
+msgid "Player %1 not known"
+msgstr "Spēlētājs %1 nav zināms"
+
+#: src/game.py:925
+msgid "Short living wall: Tile is invisible, hence dangerous"
+msgstr "Īslaicīga siena: kauliņš ir neredzams, tāpēc bīstams"
+
+#: src/games.py:95 src/playerlist.py:67 src/tables.py:67
+msgid "Players"
+msgstr "Spēlētāji"
+
+#: src/games.py:95
+msgid "Started"
+msgstr "Sākta"
+
+#: src/games.py:107
+msgctxt "@title:window"
+msgid "Games"
+msgstr "Spēles"
+
+#: src/games.py:124
+msgctxt "start a new game"
+msgid "&New"
+msgstr "&Jauna"
+
+#: src/games.py:129
+msgid "&Load"
+msgstr "&Ielādēt"
+
+#: src/games.py:134 src/playerlist.py:56
+msgid "&Delete"
+msgstr "&Dzēst"
+
+#: src/games.py:139
+msgid "Show only pending games"
+msgstr "Rādīt tikai nepabeigtās spēles"
+
+#: src/games.py:247
+msgid ""
+"Do you really want to delete <numid>%1</numid> games?<br>This will be final, "
+"you cannot cancel it with the cancel button"
+msgstr ""
+"Vai tiešām vēlaties dzēst <numid>%1</numid> spēles?<br>Tas būs galīgi, to "
+"nevar atcelt ar atcelšanas pogu"
+
+#: src/guiutil.py:132
+msgid "kajongg"
+msgstr "kajongg"
+
+#: src/guiutil.py:134 src/kdestub.py:120 src/kdestub.py:121 src/kdestub.py:123
+msgid "Kajongg"
+msgstr "Kajongg"
+
+#: src/humanclient.py:66
+msgid "Which chow do you want to expose?"
+msgstr "Kuru Chow vēlaties atklāt?"
+
+#: src/humanclient.py:104
+msgid "Which kong do you want to declare?"
+msgstr "Kuru Kong vēlaties pieteikt?"
+
+#: src/humanclient.py:172
+msgid "Choose"
+msgstr "Izvēlēties"
+
+#: src/humanclient.py:383
+msgid "You cannot say %1"
+msgstr "Jūs nevarat teikt %1"
+
+#: src/humanclient.py:608
+msgid "Player %1 has left the table"
+msgstr "Spēlētājs %1 ir atstājis galdu"
+
+#: src/humanclient.py:671
+msgid ""
+"The game on table <numid>%1</numid> can begin. Are you ready to play now?"
+msgstr "Spēle pie galda <numid>%1</numid> var sākties. Vai sākt spēlēt tagad?"
+
+#: src/humanclient.py:691
+msgid "Ready for next hand?"
+msgstr "Sākt nākamo roku?"
+
+#: src/humanclient.py:967
+msgid "The connection to the server %1 broke, please try again later."
+msgstr "Savienojums ar serveri %1 pārtrūka, lūdzu, mēģiniet vēlāk vēlreiz."
+
+#: src/kajongg.py:81 src/kdestub.py:1092
+msgid "Mah Jongg - the ancient Chinese board game for 4 players"
+msgstr "Mah Jongg — senā ķīniešu galda spēle 4 spēlētājiem"
+
+#: src/kajongg.py:85
+msgid "all robots play with visible concealed tiles"
+msgstr "visi roboti spēlē ar redzamiem slēptajiem kauliņiem"
+
+#: src/kajongg.py:86
+msgid "start with demo mode"
+msgstr "sākt demonstrācijas režīmā"
+
+#: src/kajongg.py:87
+msgid "login to HOST"
+msgstr "pierakstīties serverī HOST"
+
+#: src/kajongg.py:88
+msgid "start new TABLE"
+msgstr "sākt jaunu galdu TABLE"
+
+#: src/kajongg.py:89
+msgid "join TABLE"
+msgstr "pievienoties galdam TABLE"
+
+#: src/kajongg.py:90
+msgid "use RULESET without asking"
+msgstr "izmantot noteikumu kopu RULESET bez jautāšanas"
+
+#: src/kajongg.py:91
+msgid "prefer PLAYER for next login"
+msgstr "dot priekšroku spēlētājam PLAYER nākamajā pierakstīšanās reizē"
+
+#: src/kajongg.py:92
+msgid "use AI variant for human player in demo mode"
+msgstr "demonstrācijas režīmā izmantot MI variantu cilvēkspēlētājam"
+
+#: src/kajongg.py:93
+msgid "write statistics to CSV"
+msgstr "rakstīt statistiku CSV datnē"
+
+#: src/kajongg.py:94
+msgid "show all available rulesets"
+msgstr "rādīt visas pieejamās noteikumu kopas"
+
+#: src/kajongg.py:95
+msgid "for testing purposes: Initializes the random generator"
+msgstr "testēšanai: inicializē nejaušo skaitļu ģeneratoru"
+
+#: src/kajongg.py:97
+msgid "show no graphical user interface. Intended only for testing"
+msgstr "nerādīt grafisko lietotāja saskarni. Paredzēts tikai testēšanai"
+
+#: src/kajongg.py:99
+msgid ""
+"use a dedicated server already running and listening on SOCKET. Intended "
+"only for testing"
+msgstr ""
+"izmantot jau darbojošos atvēlētu serveri, kas klausās ligzdā SOCKET. "
+"Paredzēts tikai testēšanai"
+
+#: src/kajongg.py:101
+msgid ""
+"use a dedicated server already running and listening on PORT. Intended only "
+"for testing"
+msgstr ""
+"izmantot jau darbojošos atvēlētu serveri, kas klausās portā PORT. Paredzēts "
+"tikai testēšanai"
+
+#: src/kdestub.py:278
+msgid "&OK"
+msgstr "&Labi"
+
+#: src/kdestub.py:279
+msgid "&Apply"
+msgstr "&Lietot"
+
+#: src/kdestub.py:280
+msgid "&Cancel"
+msgstr "&Atcelt"
+
+#: src/kdestub.py:281 src/kdestub.py:469
+msgid "&Help"
+msgstr "&Palīdzība"
+
+#: src/kdestub.py:282
+msgid "&Defaults"
+msgstr "&Noklusējumi"
+
+#: src/kdestub.py:352
+msgctxt "@action:inmenu"
+msgid "Show St&atusbar"
+msgstr "Rādīt st&atusa joslu"
+
+#: src/kdestub.py:358
+msgctxt "@action:inmenu"
+msgid "Show &Toolbar"
+msgstr "Rādīt &rīkjoslu"
+
+#: src/kdestub.py:364
+msgid "Configure Tool&bars..."
+msgstr "Konfigurēt rīk&joslas..."
+
+#: src/kdestub.py:366
+msgid "Configure toolbars"
+msgstr "Konfigurēt rīkjoslas"
+
+#: src/kdestub.py:373
+msgid "Configure &Kajongg..."
+msgstr "Konfigurēt &Kajongg..."
+
+#: src/kdestub.py:375 src/kdestub.py:1153
+msgid "Configure"
+msgstr "Konfigurēt"
+
+#: src/kdestub.py:465
+msgid "&Game"
+msgstr "&Spēle"
+
+#: src/kdestub.py:466
+msgid "&View"
+msgstr "&Skats"
+
+#: src/kdestub.py:467
+msgid "&Settings"
+msgstr "&Iestatījumi"
+
+#: src/kdestub.py:477
+msgctxt "@action:inmenu"
+msgid "&Help"
+msgstr "&Palīdzība"
+
+#: src/kdestub.py:480 src/kdestub.py:857
+msgid "Switch Application Language"
+msgstr "Pārslēgt lietotnes valodu"
+
+#: src/kdestub.py:484
+msgctxt "@action:inmenu"
+msgid "About &Kajongg"
+msgstr "Par &Kajongg"
+
+#: src/kdestub.py:862
+msgid "Please choose the language which should be used for this application:"
+msgstr "Lūdzu, izvēlieties valodu, kas jāizmanto šajā lietotnē:"
+
+#: src/kdestub.py:881
+msgid "Add Fallback Language"
+msgstr "Pievienot rezerves valodu"
+
+#: src/kdestub.py:893
+msgid "Primary language:"
+msgstr "Primārā valoda:"
+
+#: src/kdestub.py:893
+msgid "Fallback language:"
+msgstr "Rezerves valoda:"
+
+#: src/kdestub.py:899
+msgid "Remove"
+msgstr "Noņemt"
+
+#: src/kdestub.py:903
+msgid ""
+"This is the main application language which will be used first, before any "
+"other languages."
+msgstr ""
+"Šī ir galvenā lietotnes valoda, kas tiks izmantota pirmā, pirms citām "
+"valodām."
+
+#: src/kdestub.py:905
+msgid ""
+"This is the language which will be used if any previous languages do not "
+"contain a proper translation."
+msgstr ""
+"Šī ir valoda, kas tiks izmantota, ja iepriekšējās valodās nav atbilstoša "
+"tulkojuma."
+
+#: src/kdestub.py:1035
+msgid "About Kajongg"
+msgstr "Par Kajongg"
+
+#: src/kdestub.py:1055
+msgid "Version: %1"
+msgstr "Versija: %1"
+
+#: src/kdestub.py:1056
+msgid "Protocol version %1"
+msgstr "Protokola versija %1"
+
+#: src/kdestub.py:1059
+msgid "Original author"
+msgstr "Sākotnējais autors"
+
+#: src/kdestub.py:1066
+msgid "KDE Frameworks (not installed or not usable)"
+msgstr "KDE Frameworks (nav instalēts vai nav izmantojams)"
+
+#: src/kdestub.py:1072
+msgctxt "kajongg"
+msgid "Using versions %1"
+msgstr "Izmanto versijas %1"
+
+#: src/kdestub.py:1093
+msgid ""
+"This is the classical Mah Jongg for four players. If you are looking for Mah "
+"Jongg solitaire please use the application kmahjongg."
+msgstr ""
+"Šī ir klasiskā Mah Jongg četriem spēlētājiem. Ja meklējat Mah Jongg "
+"pasjansu, lūdzu, izmantojiet lietotni kmahjongg."
+
+#: src/kdestub.py:1110
+msgid ""
+"Please use <a href=\"https://bugs.kde.org\">https://bugs.kde.org</a> to "
+"report bugs."
+msgstr ""
+"Lai ziņotu par kļūdām, lūdzu, izmantojiet <a href=\"https://bugs.kde.org"
+"\">https://bugs.kde.org</a>."
+
+#: src/kdestub.py:1115
+msgid "Authors:"
+msgstr "Autori:"
+
+#: src/kdestub.py:1356
+msgid "Configure Toolbars"
+msgstr "Konfigurēt rīkjoslas"
+
+#: src/kdestub.py:1358
+msgid "A&vailable actions:"
+msgstr "&Pieejamās darbības:"
+
+#: src/kdestub.py:1369
+msgid "Curr&ent actions:"
+msgstr "Pa&šreizējās darbības:"
+
+#: src/login.py:177
+msgid "trying to start local server %1"
+msgstr "mēģina startēt lokālo serveri %1"
+
+#: src/login.py:188 src/login.py:637
+msgid "removed stale socket <filename>%1</filename>"
+msgstr "noņemta novecojusi ligzda <filename>%1</filename>"
+
+#: src/login.py:208
+msgid "started the local kajongg server: pid=<numid>%1</numid> %2"
+msgstr "startēts lokālais kajongg serveris: pid=<numid>%1</numid> %2"
+
+#: src/login.py:251
+msgctxt "kajongg"
+msgid "Login"
+msgstr "Pierakstīšanās"
+
+#: src/login.py:300 src/login.py:406
+msgid "Game server:"
+msgstr "Spēles serveris:"
+
+#: src/login.py:303 src/login.py:408
+msgid "Username:"
+msgstr "Lietotājvārds:"
+
+#: src/login.py:306 src/login.py:411
+msgid "Password:"
+msgstr "Parole:"
+
+#: src/login.py:308
+msgctxt "kajongg"
+msgid "Ruleset:"
+msgstr "Noteikumu kopa:"
+
+#: src/login.py:400
+msgctxt "@title:window"
+msgid "Create User Account"
+msgstr "Izveidot lietotāja kontu"
+
+#: src/login.py:414
+msgid "Repeat password:"
+msgstr "Atkārtojiet paroli:"
+
+#: src/login.py:565
+msgid "You are already connected to server %1"
+msgstr "Savienojums ar serveri %1 jau ir izveidots"
+
+#: src/login.py:605
+msgctxt "USER is not known on SERVER"
+msgid "%1 is not known on %2, do you want to open an account?"
+msgstr "%1 nav zināms serverī %2. Vai vēlaties atvērt kontu?"
+
+#: src/login.py:618
+msgid "Server %1 did not answer"
+msgstr "Serveris %1 neatbildēja"
+
+#: src/login.py:620
+msgid "Server %1 refused connection"
+msgstr "Serveris %1 atteica savienojumu"
+
+#: src/login.py:622
+msgid "Server %1 does not run a kajongg server"
+msgstr "Serverī %1 nedarbojas kajongg serveris"
+
+#: src/login.py:624
+msgid "Address for server %1 cannot be found"
+msgstr "Servera %1 adresi nevar atrast"
+
+#: src/login.py:627
+msgid "Login to server %1 failed: You have no network connection"
+msgstr "Pierakstīšanās serverī %1 neizdevās: nav tīkla savienojuma"
+
+#: src/login.py:638
+msgid "Please try again"
+msgstr "Lūdzu, mēģiniet vēlreiz"
+
+#: src/mainwindow.py:486
+msgctxt "@action:inmenu"
+msgid "&Score Manual Game"
+msgstr "&Skaitīt punktus manuālai spēlei"
+
+#: src/mainwindow.py:488
+msgctxt "@action:intoolbar"
+msgid "Manual Game"
+msgstr "Manuāla spēle"
+
+#: src/mainwindow.py:491
+msgctxt "kajongg @info:tooltip"
+msgid "&Score a manual game."
+msgstr "&Skaitīt punktus manuālai spēlei."
+
+#: src/mainwindow.py:493
+msgctxt "@action:intoolbar"
+msgid "&Play"
+msgstr "&Spēlēt"
+
+#: src/mainwindow.py:496
+msgctxt "kajongg @info:tooltip"
+msgid "Start a new game."
+msgstr "Sākt jaunu spēli."
+
+#: src/mainwindow.py:498
+msgctxt "@action:inmenu"
+msgid "&Abort Game"
+msgstr "&Pārtraukt spēli"
+
+#: src/mainwindow.py:502
+msgctxt "kajongg @info:tooltip"
+msgid "Abort the current game."
+msgstr "Pārtraukt pašreizējo spēli."
+
+#: src/mainwindow.py:504
+msgctxt "@action:inmenu"
+msgid "&Quit Kajongg"
+msgstr "&Iziet no Kajongg"
+
+#: src/mainwindow.py:507
+msgctxt "@action:intoolbar"
+msgid "&Players"
+msgstr "&Spēlētāji"
+
+#: src/mainwindow.py:510
+msgctxt "kajongg @info:tooltip"
+msgid "define your players."
+msgstr "definēt spēlētājus."
+
+#: src/mainwindow.py:512
+msgctxt "@action:intoolbar"
+msgid "&Rulesets"
+msgstr "&Noteikumu kopas"
+
+#: src/mainwindow.py:515
+msgctxt "kajongg @info:tooltip"
+msgid "customize rulesets."
+msgstr "pielāgot noteikumu kopas."
+
+#: src/mainwindow.py:519
+msgctxt "@action:inmenu"
+msgid "&Change Visual Angle"
+msgstr "&Mainīt skata leņķi"
+
+#: src/mainwindow.py:520
+msgctxt "@action:intoolbar"
+msgid "Angle"
+msgstr "Leņķis"
+
+#: src/mainwindow.py:523
+msgctxt "kajongg @info:tooltip"
+msgid "Change the visual appearance of the tiles."
+msgstr "Mainīt kauliņu vizuālo izskatu."
+
+#: src/mainwindow.py:527
+msgctxt "@action:inmenu"
+msgid "F&ull Screen Mode"
+msgstr "Pilnekrāna &režīms"
+
+#: src/mainwindow.py:530
+msgctxt "kajongg @action:inmenu"
+msgid "&Score Table"
+msgstr "&Punktu tabula"
+
+#: src/mainwindow.py:532
+msgctxt "kajongg @action:intoolbar"
+msgid "&Scores"
+msgstr "&Punkti"
+
+#: src/mainwindow.py:534
+msgctxt "kajongg @info:tooltip"
+msgid "Show or hide the score table for the current game."
+msgstr "Rādīt vai slēpt pašreizējās spēles punktu tabulu."
+
+#: src/mainwindow.py:536
+msgctxt "@action:inmenu"
+msgid "&Explain Scores"
+msgstr "&Izskaidrot punktus"
+
+#: src/mainwindow.py:537
+msgctxt "@action:intoolbar"
+msgid "&Explain"
+msgstr "&Izskaidrot"
+
+#: src/mainwindow.py:539
+msgctxt "kajongg @info:tooltip"
+msgid "Explain the scoring for all players in the current game."
+msgstr "Izskaidrot visu pašreizējās spēles spēlētāju punktu skaitīšanu."
+
+#: src/mainwindow.py:541
+msgctxt "@action:inmenu"
+msgid "&Demo Mode"
+msgstr "&Demonstrācijas režīms"
+
+#: src/mainwindow.py:544
+msgctxt "kajongg @info:tooltip"
+msgid "Let the computer take over for you. Start a new local game if needed."
+msgstr "Ļaut datoram spēlēt jūsu vietā. Ja vajadzīgs, sākt jaunu lokālu spēli."
+
+#: src/mainwindow.py:546
+msgid "C&hat"
+msgstr "Tērzē&šana"
+
+#: src/mainwindow.py:549
+msgctxt "kajongg @info:tooltip"
+msgid "Chat with the other players."
+msgstr "Tērzēt ar citiem spēlētājiem."
+
+#: src/message.py:250
+msgid "saying %1 violates Original Call"
+msgstr "teikt %1 pārkāpj sākotnējo pieteikumu"
+
+#: src/message.py:263
+msgid ""
+"claiming %1 is dangerous because you will have to discard a dangerous tile"
+msgstr "pieprasīt %1 ir bīstami, jo jums būs jāizmet bīstams kauliņš"
+
+#: src/message.py:268
+msgid ""
+"claiming %1 for %2 is dangerous because you will have to discard a dangerous "
+"tile"
+msgstr ""
+"pieprasīt %1 kombinācijai %2 ir bīstami, jo jums būs jāizmet bīstams kauliņš"
+
+#: src/message.py:271
+msgid "You may say %1"
+msgstr "Jūs varat teikt %1"
+
+#: src/message.py:280
+msgctxt "kajongg"
+msgid "Pung"
+msgstr "Pung"
+
+#: src/message.py:281
+msgctxt "kajongg game dialog:Key for Pung"
+msgid "P"
+msgstr "P"
+
+#: src/message.py:299
+msgctxt "kajongg"
+msgid "Kong"
+msgstr "Kong"
+
+#: src/message.py:300
+msgctxt "kajongg game dialog:Key for Kong"
+msgid "K"
+msgstr "K"
+
+#: src/message.py:326
+msgid "saying Kong for %1 violates Original Call"
+msgstr "teikt Kong kauliņam %1 pārkāpj sākotnējo pieteikumu"
+
+#: src/message.py:330
+msgid "You may say Kong for %1"
+msgstr "Jūs varat teikt Kong kauliņam %1"
+
+#: src/message.py:344
+msgctxt "kajongg"
+msgid "Chow"
+msgstr "Chow"
+
+#: src/message.py:345
+msgctxt "kajongg game dialog:Key for Chow"
+msgid "C"
+msgstr "C"
+
+#: src/message.py:378
+msgctxt "kajongg"
+msgid "Mah Jongg"
+msgstr "Mah Jongg"
+
+#: src/message.py:379
+msgctxt "kajongg game dialog:Key for Mah Jongg"
+msgid "M"
+msgstr "M"
+
+#: src/message.py:387
+msgid "Press here and you win"
+msgstr "Nospiediet šeit, un jūs uzvarat"
+
+#: src/message.py:401
+msgctxt "kajongg"
+msgid "Original Call"
+msgstr "Sākotnējais pieteikums"
+
+#: src/message.py:402
+msgctxt "kajongg game dialog:Key for Original Call"
+msgid "O"
+msgstr "S"
+
+#: src/message.py:418
+msgid "discarding %1 and declaring Original Call makes this hand unwinnable"
+msgstr "izmetot %1 un piesakot sākotnējo pieteikumu, šī roka kļūst neuzvarama"
+
+#: src/message.py:422
+msgid ""
+"Discard a tile, declaring Original Call meaning you need only one tile to "
+"complete the hand and will not alter the hand in any way (except bonus tiles)"
+msgstr ""
+"Izmest kauliņu, piesakot sākotnējo pieteikumu, kas nozīmē, ka rokas "
+"pabeigšanai vajadzīgs tikai viens kauliņš un roka nekādā veidā netiks "
+"mainīta (izņemot bonusa kauliņus)"
+
+#: src/message.py:447
+msgctxt "kajongg"
+msgid "Discard"
+msgstr "Izmest"
+
+#: src/message.py:448
+msgctxt "kajongg game dialog:Key for Discard"
+msgid "D"
+msgstr "I"
+
+#: src/message.py:465
+msgid "discarding %1 violates Original Call"
+msgstr "izmest %1 pārkāpj sākotnējo pieteikumu"
+
+#: src/message.py:468
+msgid "discarding %1 is Dangerous Game"
+msgstr "izmest %1 ir bīstama spēle"
+
+#: src/message.py:471
+msgid "discard the least useful tile"
+msgstr "izmest vismazāk noderīgo kauliņu"
+
+#: src/message.py:551
+msgid "%1 is not ready to start the game"
+msgstr "%1 vēl nevar sākt spēli"
+
+#: src/message.py:590
+msgid "Kajongg <numid>%1</numid>"
+msgstr "Kajongg <numid>%1</numid>"
+
+#: src/message.py:676
+msgctxt "kajongg"
+msgid "Violates Original Call"
+msgstr "Pārkāpj sākotnējo pieteikumu"
+
+#: src/message.py:819
+msgctxt "kajongg"
+msgid "Dangerous Game"
+msgstr "Bīstama spēle"
+
+#: src/message.py:834
+msgctxt "kajongg"
+msgid "No Choice"
+msgstr "Nav izvēles"
+
+#: src/message.py:896
+msgctxt "kajongg"
+msgid "OK"
+msgstr "Labi"
+
+#: src/message.py:897
+msgctxt "kajongg game dialog:Key for OK"
+msgid "O"
+msgstr "L"
+
+#: src/message.py:901
+msgid "Confirm that you saw the message"
+msgstr "Apstiprināt, ka redzējāt ziņojumu"
+
+#: src/message.py:909
+msgctxt "kajongg"
+msgid "No Claim"
+msgstr "Nepieprasīt"
+
+#: src/message.py:910
+msgctxt "kajongg game dialog:Key for No claim"
+msgid "N"
+msgstr "N"
+
+#: src/message.py:914
+msgid "You cannot or do not want to claim this tile"
+msgstr "Jūs nevarat vai nevēlaties pieprasīt šo kauliņu"
+
+#: src/mjresource.py:92
+msgid ""
+"cannot find any %1 in the following directories, is libkmahjongg installed?"
+msgstr "nevar atrast nevienu %1 šajās mapēs; vai libkmahjongg ir instalēts?"
+
+#: src/mjresource.py:116
+msgid "cannot find %1, using default"
+msgstr "nevar atrast %1, izmanto noklusējumu"
+
+#: src/mjresource.py:131
+msgid "unknown name"
+msgstr "nezināms nosaukums"
+
+#: src/mjresource.py:132
+msgid "unknown author"
+msgstr "nezināms autors"
+
+#: src/mjresource.py:135
+msgid "no description available"
+msgstr "apraksts nav pieejams"
+
+#: src/mjresource.py:138
+msgid "no E-Mail address available"
+msgstr "e-pasta adrese nav pieejama"
+
+#: src/player.py:725
+msgid "%1 claiming MahJongg: She does not really have tile %2"
+msgstr "%1 piesaka MahJongg: patiesībā nav kauliņa %2"
+
+#: src/player.py:734
+msgid ""
+"%1 claiming MahJongg: She did not pass all concealed tiles to the server"
+msgstr "%1 piesaka MahJongg: serverim netika nodoti visi slēptie kauliņi"
+
+#: src/player.py:855
+msgid "Player %1 has 3 or 4 exposed melds, all are green"
+msgstr "Spēlētājam %1 ir 3 vai 4 atklātas kombinācijas, visas zaļas"
+
+#: src/player.py:863
+msgid "Player %1 may try a True Color Game"
+msgstr "Spēlētājs %1 var mēģināt tīras krāsas spēli"
+
+#: src/player.py:866
+msgid "Player %1 may try an All Terminals Game"
+msgstr "Spēlētājs %1 var mēģināt visu gala kauliņu spēli"
+
+#: src/player.py:879
+msgid "Player %1 exposed many winds"
+msgstr "Spēlētājs %1 atklāja daudz vēju"
+
+#: src/player.py:883
+msgid "Player %1 exposed many dragons"
+msgstr "Spēlētājs %1 atklāja daudz pūķu"
+
+#: src/playerlist.py:50
+msgctxt "define a new player"
+msgid "&New"
+msgstr "&Jauns"
+
+#: src/playerlist.py:110
+msgid "Player %1 already exists"
+msgstr "Spēlētājs %1 jau pastāv"
+
+#: src/playerlist.py:121
+msgid "Error while adding player %1: %2"
+msgstr "Kļūda, pievienojot spēlētāju %1: %2"
+
+#: src/playerlist.py:176
+msgid ""
+"There are %1 finished and %2 unfinished games for %3, delete %3 anyway?  "
+"This will also delete all games played by %3!"
+msgstr ""
+"Spēlētājam %3 ir %1 pabeigtas un %2 nepabeigtas spēles. Vai tomēr dzēst %3?  "
+"Tas izdzēsīs arī visas spēles, ko spēlēja %3!"
+
+#: src/predefined.py:29
+msgid "Classical Chinese standard"
+msgstr "Klasiskais ķīniešu standarts"
+
+#: src/predefined.py:35
+msgid "Classical Chinese"
+msgstr "Klasiskais ķīniešu"
+
+#: src/predefined.py:41
+msgid "Last Tile Taken from Dead Wall"
+msgstr "Pēdējais kauliņš paņemts no mirušās sienas"
+
+#: src/predefined.py:43
+msgid ""
+"The dead wall is also called kong box: The last 16 tiles of the wall used as "
+"source of replacement tiles"
+msgstr ""
+"Mirušo sienu sauc arī par Kong kasti: pēdējie 16 sienas kauliņi, ko izmanto "
+"kā aizvietošanas kauliņu avotu"
+
+#: src/predefined.py:46
+msgid "Last Tile is Last Tile of Wall"
+msgstr "Pēdējais kauliņš ir pēdējais sienas kauliņš"
+
+#: src/predefined.py:48
+msgid ""
+"Winner said Mah Jong with the last tile taken from the living end of the wall"
+msgstr ""
+"Uzvarētājs teica Mah Jong ar pēdējo kauliņu, kas paņemts no sienas dzīvā gala"
+
+#: src/predefined.py:50
+msgid "Last Tile is Last Tile of Wall Discarded"
+msgstr "Pēdējais kauliņš ir izmestais pēdējais sienas kauliņš"
+
+#: src/predefined.py:52
+msgid ""
+"Winner said Mah Jong by claiming the last tile taken from the living end of "
+"the wall, discarded by another player"
+msgstr ""
+"Uzvarētājs teica Mah Jong, pieprasot pēdējo no sienas dzīvā gala paņemto "
+"kauliņu, ko izmeta cits spēlētājs"
+
+#: src/predefined.py:55
+msgid "Robbing the Kong"
+msgstr "Kong aplaupīšana"
+
+#: src/predefined.py:56
+msgid ""
+"Winner said Mah Jong by claiming the 4th tile of a kong another player just "
+"declared"
+msgstr ""
+"Uzvarētājs teica Mah Jong, pieprasot 4. kauliņu no Kong, ko cits spēlētājs "
+"tikko pieteica"
+
+#: src/predefined.py:59
+msgid "Mah Jongg with Original Call"
+msgstr "Mah Jongg ar sākotnējo pieteikumu"
+
+#: src/predefined.py:62
+msgid ""
+"Just before the first discard, a player can declare Original Call meaning "
+"she needs only one tile to complete the hand and announces she will not "
+"alter the hand in any way (except bonus tiles)"
+msgstr ""
+"Tieši pirms pirmās izmešanas spēlētājs var pieteikt sākotnējo pieteikumu, "
+"kas nozīmē, ka rokas pabeigšanai vajadzīgs tikai viens kauliņš, un paziņo, "
+"ka roka nekādā veidā netiks mainīta (izņemot bonusa kauliņus)"
+
+#: src/predefined.py:65
+msgid "Dangerous Game"
+msgstr "Bīstama spēle"
+
+#: src/predefined.py:66
+msgid ""
+"In some situations discarding a tile that has a high chance to help somebody "
+"to win is declared to be dangerous, and if that tile actually makes somebody "
+"win, the discarder pays the winner for all"
+msgstr ""
+"Dažās situācijās kauliņa izmešana, kam ir liela iespēja palīdzēt kādam "
+"uzvarēt, tiek pasludināta par bīstamu, un, ja šis kauliņš patiešām kādam dod "
+"uzvaru, izmetējs samaksā uzvarētājam par visiem"
+
+#: src/predefined.py:70
+msgid "Twofold Fortune"
+msgstr "Divkārša veiksme"
+
+#: src/predefined.py:71
+msgid ""
+"Kong after Kong: Declare Kong and a second Kong with the replacement tile "
+"and Mah Jong with the second replacement tile"
+msgstr ""
+"Kong pēc Kong: piesakiet Kong un otru Kong ar aizvietošanas kauliņu un Mah "
+"Jong ar otro aizvietošanas kauliņu"
+
+#: src/predefined.py:75
+msgid "Blessing of Heaven"
+msgstr "Debesu svētība"
+
+#: src/predefined.py:76
+msgid "East says Mah Jong with the unmodified dealt tiles"
+msgstr "Austrumi saka Mah Jong ar nemainītiem izdalītajiem kauliņiem"
+
+#: src/predefined.py:78
+msgid "Blessing of Earth"
+msgstr "Zemes svētība"
+
+#: src/predefined.py:79
+msgid ""
+"South, West or North says Mah Jong with the first tile discarded by East"
+msgstr ""
+"Dienvidi, Rietumi vai Ziemeļi saka Mah Jong ar pirmo Austrumu izmesto kauliņu"
+
+#: src/predefined.py:81
+msgid "East won nine times in a row"
+msgstr "Austrumi uzvarēja deviņas reizes pēc kārtas"
+
+#: src/predefined.py:82
+msgid "If that happens, East gets a limit score and the winds rotate"
+msgstr "Ja tā notiek, Austrumi saņem limita punktus un vēji rotē"
+
+#: src/predefined.py:87
+msgid ""
+"False Naming of Discard, Claimed for Mah Jongg and False Declaration of Mah "
+"Jongg"
+msgstr ""
+"Nepareizi nosaukts izmestais kauliņš, pieprasīts Mah Jongg un nepatiess Mah "
+"Jongg pieteikums"
+
+#: src/predefined.py:93
+msgid "Own Flower and Own Season"
+msgstr "Savs zieds un savs gadalaiks"
+
+#: src/predefined.py:96
+msgid "All Flowers"
+msgstr "Visi ziedi"
+
+#: src/predefined.py:97
+msgid "All Seasons"
+msgstr "Visi gadalaiki"
+
+#: src/predefined.py:99
+msgid "Three Concealed Pongs"
+msgstr "Trīs slēpti Pong"
+
+#: src/predefined.py:103
+msgid "Long Hand"
+msgstr "Gara roka"
+
+#: src/predefined.py:104
+msgid "The hand contains too many tiles"
+msgstr "Rokā ir pārāk daudz kauliņu"
+
+#: src/predefined.py:109
+msgid "Tiles in Hand"
+msgstr "Kauliņi rokā"
+
+#: src/predefined.py:114
+msgid "Points Needed for Mah Jongg"
+msgstr "Mah Jongg vajadzīgie punkti"
+
+#: src/predefined.py:118
+msgid "Minimum number of doubles needed for Mah Jongg"
+msgstr "Minimālais Mah Jongg vajadzīgo dubultojumu skaits"
+
+#: src/predefined.py:121
+msgid "Points for a Limit Hand"
+msgstr "Punkti par limita roku"
+
+#: src/predefined.py:125
+msgid "Play with the roof off"
+msgstr "Spēlēt bez jumta"
+
+#: src/predefined.py:126
+msgid "Play with no upper scoring limit"
+msgstr "Spēlēt bez augšējā punktu limita"
+
+#: src/predefined.py:128
+msgid "Claim Timeout"
+msgstr "Pieprasīšanas noildze"
+
+#: src/predefined.py:132
+msgid "Size of Kong Box"
+msgstr "Kong kastes izmērs"
+
+#: src/predefined.py:133
+msgid "The Kong Box is used for replacement tiles when declaring kongs"
+msgstr "Kong kasti izmanto aizvietošanas kauliņiem, piesakot Kong"
+
+#: src/predefined.py:135
+msgid "Play with Bonus Tiles"
+msgstr "Spēlēt ar bonusa kauliņiem"
+
+#: src/predefined.py:136
+msgid "Bonus tiles increase the luck factor"
+msgstr "Bonusa kauliņi palielina veiksmes faktoru"
+
+#: src/predefined.py:138
+msgid "Minimum number of rounds in game"
+msgstr "Minimālais raundu skaits spēlē"
+
+#: src/predefined.py:142
+msgid "number of allowed chows"
+msgstr "atļauto Chow skaits"
+
+#: src/predefined.py:143
+msgid "The number of chows a player may build"
+msgstr "Chow skaits, ko spēlētājs drīkst izveidot"
+
+#: src/predefined.py:145
+msgid "must declare calling hand"
+msgstr "jāpiesaka gaidošā roka"
+
+#: src/predefined.py:147
+msgid "Mah Jongg is only allowed after having declared to have a calling hand"
+msgstr "Mah Jongg atļauts tikai pēc gaidošās rokas pieteikšanas"
+
+#: src/predefined.py:149
+msgid "Standard Rotation"
+msgstr "Standarta rotācija"
+
+#: src/predefined.py:152
+msgid "Discard tiles ordered"
+msgstr "Izmest kauliņus sakārtoti"
+
+#: src/predefined.py:154
+msgid "Discard tiles ordered from top left"
+msgstr "Izmest kauliņus sakārtoti no augšējā kreisā stūra"
+
+#: src/predefined.py:156
+msgid "Leave holes for claimed discards"
+msgstr "Atstāt caurumus pieprasītajiem izmestajiem kauliņiem"
+
+#: src/predefined.py:159
+msgid ""
+"Only when discarding tiles ordered: Do not place the next discard where the "
+"claimed discard was"
+msgstr ""
+"Tikai izmetot kauliņus sakārtoti: nenovietot nākamo izmesto kauliņu tur, kur "
+"bija pieprasītais"
+
+#: src/predefined.py:168
+msgid "Last Tile Completes Pair of 2..8"
+msgstr "Pēdējais kauliņš pabeidz 2..8 pāri"
+
+#: src/predefined.py:172
+msgid "Last Tile Completes Pair of Terminals or Honors"
+msgstr "Pēdējais kauliņš pabeidz gala vai goda kauliņu pāri"
+
+#: src/predefined.py:175
+msgid "Last Tile is Only Possible Tile"
+msgstr "Pēdējais kauliņš ir vienīgais iespējamais"
+
+#: src/predefined.py:179
+msgid "Won with Last Tile Taken from Wall"
+msgstr "Uzvarēts ar pēdējo no sienas paņemto kauliņu"
+
+#: src/predefined.py:184
+msgid "Zero Point Hand"
+msgstr "Nulles punktu roka"
+
+#: src/predefined.py:185
+msgid "The hand has 0 basis points excluding bonus tiles"
+msgstr "Rokai ir 0 bāzes punktu, neskaitot bonusa kauliņus"
+
+#: src/predefined.py:186
+msgid "No Chow"
+msgstr "Bez Chow"
+
+#: src/predefined.py:188
+msgid "Only Concealed Melds"
+msgstr "Tikai slēptas kombinācijas"
+
+#: src/predefined.py:192
+msgid "False Color Game"
+msgstr "Nepatiesas krāsas spēle"
+
+#: src/predefined.py:193
+msgid ""
+"Only same-colored tiles (only bamboo/stone/character) plus any number of "
+"winds and dragons"
+msgstr ""
+"Tikai vienas krāsas kauliņi (tikai bambuss/akmens/zīme) un jebkurš skaits "
+"vēju un pūķu"
+
+#: src/predefined.py:196
+msgid "True Color Game"
+msgstr "Tīras krāsas spēle"
+
+#: src/predefined.py:197
+msgid "Only same-colored tiles (only bamboo/stone/character)"
+msgstr "Tikai vienas krāsas kauliņi (tikai bambuss/akmens/zīme)"
+
+#: src/predefined.py:199
+msgid "Concealed True Color Game"
+msgstr "Slēpta tīras krāsas spēle"
+
+#: src/predefined.py:200
+msgid "All tiles concealed and of the same suit, no honors"
+msgstr "Visi kauliņi slēpti un vienas masts, bez goda kauliņiem"
+
+#: src/predefined.py:202
+msgid "Only Terminals and Honors"
+msgstr "Tikai gala un goda kauliņi"
+
+#: src/predefined.py:203
+msgid "Only winds, dragons, 1 and 9"
+msgstr "Tikai vēji, pūķi, 1 un 9"
+
+#: src/predefined.py:204
+msgid "Only Honors"
+msgstr "Tikai goda kauliņi"
+
+#: src/predefined.py:205
+msgid "Only winds and dragons"
+msgstr "Tikai vēji un pūķi"
+
+#: src/predefined.py:207
+msgid "Hidden Treasure"
+msgstr "Slēptais dārgums"
+
+#: src/predefined.py:208
+msgid "Only hidden Pungs or Kongs, last tile from wall"
+msgstr "Tikai slēpti Pung vai Kong, pēdējais kauliņš no sienas"
+
+#: src/predefined.py:210
+msgid "Heads and Tails"
+msgstr "Galvas un astes"
+
+#: src/predefined.py:211
+msgid "Only 1 and 9"
+msgstr "Tikai 1 un 9"
+
+#: src/predefined.py:213
+msgid "Fourfold Plenty"
+msgstr "Četrkārša pārpilnība"
+
+#: src/predefined.py:214
+msgid "4 Kongs"
+msgstr "4 Kong"
+
+#: src/predefined.py:216 src/predefined.py:430
+msgid "Three Great Scholars"
+msgstr "Trīs dižie zinātnieki"
+
+#: src/predefined.py:217 src/predefined.py:337
+msgid "3 Pungs or Kongs of dragons"
+msgstr "3 pūķu Pung vai Kong"
+
+#: src/predefined.py:218
+msgid "Four Blessings Hovering over the Door"
+msgstr "Četras svētības virs durvīm"
+
+#: src/predefined.py:220 src/predefined.py:342
+msgid "4 Pungs or Kongs of winds"
+msgstr "4 vēju Pung vai Kong"
+
+#: src/predefined.py:221
+msgid "Imperial Jade"
+msgstr "Imperatora nefrīts"
+
+#: src/predefined.py:222
+msgid "Only green tiles: Green dragon and Bamboo 2,3,4,6,8"
+msgstr "Tikai zaļi kauliņi: zaļais pūķis un bambuss 2, 3, 4, 6, 8"
+
+#: src/predefined.py:223
+msgid "Gathering the Plum Blossom from the Roof"
+msgstr "Plūmes ziedu vākšana no jumta"
+
+#: src/predefined.py:225
+msgid "Mah Jong with stone 5 from the dead wall"
+msgstr "Mah Jong ar akmeni 5 no mirušās sienas"
+
+#: src/predefined.py:227
+msgid "Plucking the Moon from the Bottom of the Sea"
+msgstr "Mēness plūkšana no jūras dzelmes"
+
+#: src/predefined.py:228
+msgid "Mah Jong with the last tile from the wall being a stone 1"
+msgstr "Mah Jong, kad pēdējais sienas kauliņš ir akmens 1"
+
+#: src/predefined.py:230
+msgid "Scratching a Carrying Pole"
+msgstr "Nēšu kārts skrāpēšana"
+
+#: src/predefined.py:231
+msgid "Robbing the Kong of bamboo 2"
+msgstr "Bambusa 2 Kong aplaupīšana"
+
+#: src/predefined.py:237 src/predefined.py:526
+msgid "Standard Mah Jongg"
+msgstr "Standarta Mah Jongg"
+
+#: src/predefined.py:242
+msgid "Nine Gates"
+msgstr "Deviņi vārti"
+
+#: src/predefined.py:244
+msgid ""
+"A concealed hand in one color 1112345678999 plus last tile of this suit "
+"(from wall or discarded)"
+msgstr ""
+"Slēpta vienas krāsas roka 1112345678999 un pēdējais šīs masts kauliņš (no "
+"sienas vai izmestais)"
+
+#: src/predefined.py:246
+msgid "Thirteen Orphans"
+msgstr "Trīspadsmit bāreņi"
+
+#: src/predefined.py:247
+msgid ""
+"13 single tiles: All dragons, winds, 1, 9 and a 14th tile building a pair "
+"with one of them"
+msgstr ""
+"13 atsevišķi kauliņi: visi pūķi, vēji, 1, 9 un 14. kauliņš, kas veido pāri "
+"ar vienu no tiem"
+
+#: src/predefined.py:251
+msgid "Pung/Kong of Dragons"
+msgstr "Pūķu Pung/Kong"
+
+#: src/predefined.py:253
+msgid "Pung/Kong of Own Wind"
+msgstr "Sava vēja Pung/Kong"
+
+#: src/predefined.py:256
+msgid "Pung/Kong of Round Wind"
+msgstr "Raunda vēja Pung/Kong"
+
+#: src/predefined.py:260
+msgid "Exposed Kong"
+msgstr "Atklāts Kong"
+
+#: src/predefined.py:263
+msgid "Exposed Kong of Terminals"
+msgstr "Atklāts gala kauliņu Kong"
+
+#: src/predefined.py:266
+msgid "Exposed Kong of Honors"
+msgstr "Atklāts goda kauliņu Kong"
+
+#: src/predefined.py:269
+msgid "Exposed Pung"
+msgstr "Atklāts Pung"
+
+#: src/predefined.py:272
+msgid "Exposed Pung of Terminals"
+msgstr "Atklāts gala kauliņu Pung"
+
+#: src/predefined.py:275
+msgid "Exposed Pung of Honors"
+msgstr "Atklāts goda kauliņu Pung"
+
+#: src/predefined.py:279
+msgid "Concealed Kong"
+msgstr "Slēpts Kong"
+
+#: src/predefined.py:282
+msgid "Concealed Kong of Terminals"
+msgstr "Slēpts gala kauliņu Kong"
+
+#: src/predefined.py:285
+msgid "Concealed Kong of Honors"
+msgstr "Slēpts goda kauliņu Kong"
+
+#: src/predefined.py:288
+msgid "Concealed Pung"
+msgstr "Slēpts Pung"
+
+#: src/predefined.py:291
+msgid "Concealed Pung of Terminals"
+msgstr "Slēpts gala kauliņu Pung"
+
+#: src/predefined.py:294
+msgid "Concealed Pung of Honors"
+msgstr "Slēpts goda kauliņu Pung"
+
+#: src/predefined.py:297
+msgid "Pair of Own Wind"
+msgstr "Sava vēja pāris"
+
+#: src/predefined.py:299
+msgid "Pair of Round Wind"
+msgstr "Raunda vēja pāris"
+
+#: src/predefined.py:301
+msgid "Pair of Dragons"
+msgstr "Pūķu pāris"
+
+#: src/predefined.py:305
+msgid "Flower"
+msgstr "Zieds"
+
+#: src/predefined.py:307
+msgid "Season"
+msgstr "Gadalaiks"
+
+#: src/predefined.py:316
+msgid "Classical Chinese DMJL"
+msgstr "Klasiskais ķīniešu DMJL"
+
+#: src/predefined.py:322
+msgid "Classical Chinese as defined by the Deutsche Mah Jongg Liga (DMJL) e.V."
+msgstr ""
+"Klasiskais ķīniešu, kā to definējusi Deutsche Mah Jongg Liga (DMJL) e.V."
+
+#: src/predefined.py:329
+msgid "Squirming Snake"
+msgstr "Locīgā čūska"
+
+#: src/predefined.py:330
+msgid ""
+"All tiles of same color. Pung or Kong of 1 and 9, pair of 2, 5 or 8 and two "
+"Chows of the remaining values"
+msgstr ""
+"Visi kauliņi vienā krāsā. 1 un 9 Pung vai Kong, 2, 5 vai 8 pāris un divi "
+"atlikušo vērtību Chow"
+
+#: src/predefined.py:333
+msgid "Little Three Dragons"
+msgstr "Mazie trīs pūķi"
+
+#: src/predefined.py:334
+msgid "2 Pungs or Kongs of dragons and 1 pair of dragons"
+msgstr "2 pūķu Pung vai Kong un 1 pūķu pāris"
+
+#: src/predefined.py:336
+msgid "Big Three Dragons"
+msgstr "Lielie trīs pūķi"
+
+#: src/predefined.py:339
+msgid "Little Four Joys"
+msgstr "Mazie četri prieki"
+
+#: src/predefined.py:340
+msgid "3 Pungs or Kongs of winds and 1 pair of winds"
+msgstr "3 vēju Pung vai Kong un 1 vēju pāris"
+
+#: src/predefined.py:341
+msgid "Big Four Joys"
+msgstr "Lielie četri prieki"
+
+#: src/predefined.py:347
+msgid "False Naming of Discard, Claimed for Chow"
+msgstr "Nepareizi nosaukts izmestais kauliņš, pieprasīts Chow"
+
+#: src/predefined.py:350
+msgid "False Naming of Discard, Claimed for Pung/Kong"
+msgstr "Nepareizi nosaukts izmestais kauliņš, pieprasīts Pung/Kong"
+
+#: src/predefined.py:353 src/predefined.py:444 src/predefined.py:556
+msgid "False Declaration of Mah Jongg by One Player"
+msgstr "Nepatiess Mah Jongg pieteikums no viena spēlētāja"
+
+#: src/predefined.py:356
+msgid "False Declaration of Mah Jongg by Two Players"
+msgstr "Nepatiess Mah Jongg pieteikums no diviem spēlētājiem"
+
+#: src/predefined.py:359
+msgid "False Declaration of Mah Jongg by Three Players"
+msgstr "Nepatiess Mah Jongg pieteikums no trim spēlētājiem"
+
+#: src/predefined.py:362 src/predefined.py:447 src/predefined.py:559
+msgid "False Naming of Discard, Claimed for Mah Jongg"
+msgstr "Nepareizi nosaukts izmestais kauliņš, pieprasīts Mah Jongg"
+
+#: src/predefined.py:371
+msgid "Classical Chinese BMJA"
+msgstr "Klasiskais ķīniešu BMJA"
+
+#: src/predefined.py:377
+msgid "Classical Chinese as defined by the British Mah-Jong Association"
+msgstr "Klasiskais ķīniešu, kā to definējusi Britu Mah-Jong asociācija"
+
+#: src/predefined.py:392 src/predefined.py:532
+msgid "Original Call"
+msgstr "Sākotnējais pieteikums"
+
+#: src/predefined.py:396
+msgid "Gates of Heaven"
+msgstr "Debesu vārti"
+
+#: src/predefined.py:397
+msgid ""
+"All tiles concealed of same color: Values 1112345678999 with one pair from 2 "
+"to 8 (last tile from wall or discarded)"
+msgstr ""
+"Visi kauliņi slēpti un vienā krāsā: vērtības 1112345678999 ar vienu pāri no "
+"2 līdz 8 (pēdējais kauliņš no sienas vai izmestais)"
+
+#: src/predefined.py:400
+msgid "Wriggling Snake"
+msgstr "Lokanā čūska"
+
+#: src/predefined.py:401
+msgid ""
+"Pair of 1s and a run from 2 to 9 in the same suit with each of the winds"
+msgstr "1 pāris un virkne no 2 līdz 9 vienā mastī ar katru no vējiem"
+
+#: src/predefined.py:403
+msgid "Triple Knitting"
+msgstr "Trīskāršā adīšana"
+
+#: src/predefined.py:404
+msgid ""
+"Four sets of three tiles in the different suits and a pair: No Winds or "
+"Dragons"
+msgstr ""
+"Četras trīs kauliņu kopas dažādās mastīs un pāris: bez vējiem un pūķiem"
+
+#: src/predefined.py:405
+msgid "Knitting"
+msgstr "Adīšana"
+
+#: src/predefined.py:406
+msgid "7 pairs of tiles in any 2 out of 3 suits; no Winds or Dragons"
+msgstr "7 kauliņu pāri jebkurās 2 no 3 mastīm; bez vējiem un pūķiem"
+
+#: src/predefined.py:408
+msgid "All pair honors"
+msgstr "Tikai goda kauliņu pāri"
+
+#: src/predefined.py:409
+msgid "7 pairs of 1s/9s/Winds/Dragons"
+msgstr "7 pāri no 1/9/vējiem/pūķiem"
+
+#: src/predefined.py:412 src/predefined.py:536
+msgid "Own Flower"
+msgstr "Savs zieds"
+
+#: src/predefined.py:413 src/predefined.py:537
+msgid "Own Season"
+msgstr "Savs gadalaiks"
+
+#: src/predefined.py:425
+msgid "Buried Treasure"
+msgstr "Apraktais dārgums"
+
+#: src/predefined.py:426
+msgid "Concealed pungs of one suit with winds/dragons and a pair"
+msgstr "Vienas masts slēpti Pung ar vējiem/pūķiem un pāri"
+
+#: src/predefined.py:427 src/predefined.py:548
+msgid "Purity"
+msgstr "Tīrība"
+
+#: src/predefined.py:428 src/predefined.py:549
+msgid "Only same-colored tiles (no chows, dragons or winds)"
+msgstr "Tikai vienas krāsas kauliņi (bez Chow, pūķiem un vējiem)"
+
+#: src/predefined.py:431
+msgid "3 Pungs or Kongs of dragons plus any pung/kong and a pair"
+msgstr "3 pūķu Pung vai Kong, jebkurš Pung/Kong un pāris"
+
+#: src/predefined.py:434
+msgid "The 13 Unique Wonders"
+msgstr "13 unikālie brīnumi"
+
+#: src/predefined.py:441 src/predefined.py:553
+msgid "False Naming of Discard, Claimed for Chow/Pung/Kong"
+msgstr "Nepareizi nosaukts izmestais kauliņš, pieprasīts Chow/Pung/Kong"
+
+#: src/predefined.py:451
+msgid "Calling for Only Honors"
+msgstr "Gaida tikai goda kauliņus"
+
+#: src/predefined.py:455
+msgid "Calling for Wriggling Snake"
+msgstr "Gaida lokano čūsku"
+
+#: src/predefined.py:459
+msgid "Calling for Triple Knitting"
+msgstr "Gaida trīskāršo adīšanu"
+
+#: src/predefined.py:463
+msgid "Calling for Gates of Heaven"
+msgstr "Gaida debesu vārtus"
+
+#: src/predefined.py:466
+msgid "Calling for Knitting"
+msgstr "Gaida adīšanu"
+
+#: src/predefined.py:470
+msgid "Calling for Imperial Jade"
+msgstr "Gaida imperatora nefrītu"
+
+#: src/predefined.py:474
+msgid "Calling for The 13 Unique Wonders"
+msgstr "Gaida 13 unikālos brīnumus"
+
+#: src/predefined.py:477
+msgid "Calling for Three Great Scholars"
+msgstr "Gaida trīs dižos zinātniekus"
+
+#: src/predefined.py:480
+msgid "Calling for All pair honors"
+msgstr "Gaida tikai goda kauliņu pārus"
+
+#: src/predefined.py:484
+msgid "Calling for Heads and Tails"
+msgstr "Gaida galvas un astes"
+
+#: src/predefined.py:488
+msgid "Calling for Four Blessings Hovering over the Door"
+msgstr "Gaida četras svētības virs durvīm"
+
+#: src/predefined.py:491
+msgid "Calling for Buried Treasure"
+msgstr "Gaida aprakto dārgumu"
+
+#: src/predefined.py:495
+msgid "Calling for Fourfold Plenty"
+msgstr "Gaida četrkāršu pārpilnību"
+
+#: src/predefined.py:499
+msgid "Calling for Purity"
+msgstr "Gaida tīrību"
+
+#: src/predefined.py:509
+msgid "Taiwanese 16-tile game, FOR DEVELOPERS"
+msgstr "Taivānas 16 kauliņu spēle, IZSTRĀDĀTĀJIEM"
+
+#: src/predefined.py:515
+msgid ""
+"Taiwanese 16-Tiles Mah Jongg, early alpha. See https://bugs.kde.org/show_bug."
+"cgi?id=298821"
+msgstr ""
+"Taivānas 16 kauliņu Mah Jongg, agrīna alfa versija. Sk. https://bugs.kde.org/"
+"show_bug.cgi?id=298821"
+
+#: src/query.py:197
+msgctxt "kajongg name for local game server"
+msgid "Local Game"
+msgstr "Lokāla spēle"
+
+#: src/query.py:430
+msgid "Database %1 updated from schema %2 to %3"
+msgstr "Datubāze %1 atjaunināta no shēmas %2 uz %3"
+
+#: src/rule.py:49 src/scoringdialog.py:703 src/scoringdialog.py:782
+msgid "points"
+msgstr "punkti"
+
+#: src/rule.py:50
+msgctxt "kajongg"
+msgid "doubles"
+msgstr "dubultojumi"
+
+#: src/rule.py:51
+msgctxt "kajongg"
+msgid "limits"
+msgstr "limiti"
+
+#: src/rule.py:91
+msgctxt "Kajongg"
+msgid "%1 points"
+msgstr "%1 punkti"
+
+#: src/rule.py:93
+msgctxt "Kajongg"
+msgid "%1 doubles"
+msgstr "%1 dubultojumi"
+
+#: src/rule.py:98
+msgctxt "Kajongg"
+msgid "%1 limits"
+msgstr "%1 limiti"
+
+#: src/rule.py:366
+msgid "Meld Rules"
+msgstr "Kombināciju noteikumi"
+
+#: src/rule.py:367
+msgid ""
+"Meld rules are applied to single melds independent of the rest of the hand"
+msgstr ""
+"Kombināciju noteikumus piemēro atsevišķām kombinācijām neatkarīgi no pārējās "
+"rokas"
+
+#: src/rule.py:368
+msgid "Hand Rules"
+msgstr "Rokas noteikumi"
+
+#: src/rule.py:369
+msgid "Hand rules are applied to the entire hand, for all players"
+msgstr "Rokas noteikumus piemēro visai rokai visiem spēlētājiem"
+
+#: src/rule.py:370
+msgid "Winner Rules"
+msgstr "Uzvarētāja noteikumi"
+
+#: src/rule.py:371
+msgid "Winner rules are applied to the entire hand but only for the winner"
+msgstr "Uzvarētāja noteikumus piemēro visai rokai, bet tikai uzvarētājam"
+
+#: src/rule.py:372
+msgid "Loser Rules"
+msgstr "Zaudētāja noteikumi"
+
+#: src/rule.py:373
+msgid "Loser rules are applied to the entire hand but only for non-winners"
+msgstr "Zaudētāja noteikumus piemēro visai rokai, bet tikai neuzvarējušajiem"
+
+#: src/rule.py:374
+msgid "Mah Jongg Rules"
+msgstr "Mah Jongg noteikumi"
+
+#: src/rule.py:375
+msgid "Only hands matching a Mah Jongg rule can win"
+msgstr "Uzvarēt var tikai rokas, kas atbilst kādam Mah Jongg noteikumam"
+
+#: src/rule.py:376
+msgctxt "kajongg"
+msgid "Options"
+msgstr "Opcijas"
+
+#: src/rule.py:377
+msgid "Here we have several special game related options"
+msgstr "Šeit ir vairākas īpašas ar spēli saistītas opcijas"
+
+#: src/rule.py:378
+msgid "Penalties"
+msgstr "Sodi"
+
+#: src/rule.py:379
+msgid ""
+"Penalties are applied manually by the user. They are only used for scoring "
+"games.\n"
+"When playing against the computer or over the net, Kajongg will never let "
+"you get\n"
+"into a situation where you have to pay a penalty"
+msgstr ""
+"Sodus lietotājs piemēro manuāli. Tos izmanto tikai spēlēm ar punktu "
+"skaitīšanu.\n"
+"Spēlējot pret datoru vai tīklā, Kajongg nekad neļaus jums nonākt\n"
+"situācijā, kad jāmaksā sods"
+
+#: src/rule.py:579
+msgctxt "Ruleset._newKey:%1 is empty or space plus number"
+msgid "Copy%1 of %2"
+msgstr "%2 kopija%1"
+
+#: src/rule.py:935
+msgctxt "%1 can be a sentence"
+msgid "%4 have impossible values %2/%3 in rule \"%1\""
+msgstr "%4 noteikumā „%1“ ir neiespējamas vērtības %2/%3"
+
+#: src/rule.py:1023
+msgctxt "wrong value for rule"
+msgid "%1: %2 is too small, minimal value is %3"
+msgstr "%1: %2 ir pārāk mazs, minimālā vērtība ir %3"
+
+#: src/rulesetselector.py:511
+msgctxt "@title:window"
+msgid "Customize rulesets"
+msgstr "Pielāgot noteikumu kopas"
+
+#: src/rulesetselector.py:530
+msgctxt "kajongg"
+msgid "Rule"
+msgstr "Noteikums"
+
+#: src/rulesetselector.py:592
+msgid "C&opy"
+msgstr "K&opēt"
+
+#: src/rulesetselector.py:593
+msgctxt "Kajongg ruleset comparer"
+msgid "Co&mpare"
+msgstr "Salī&dzināt"
+
+#: src/rulesetselector.py:594
+msgid "&Remove"
+msgstr "&Noņemt"
+
+#: src/rulesetselector.py:595
+msgid "&Close"
+msgstr "&Aizvērt"
+
+#: src/scene.py:389 src/scene.py:517
+msgid "Do you really want to abort this game?"
+msgstr "Vai tiešām vēlaties pārtraukt šo spēli?"
+
+#: src/scoring.py:60
+msgctxt "@title:window"
+msgid "Swap Seats"
+msgstr "Mainīt sēdvietas"
+
+#: src/scoring.py:62
+msgid "By the rules, %1 and %2 should now exchange their seats. "
+msgstr "Saskaņā ar noteikumiem %1 un %2 tagad jāapmainās sēdvietām. "
+
+#: src/scoring.py:64
+msgid "&Exchange"
+msgstr "&Apmainīties"
+
+#: src/scoring.py:66
+msgid "&Keep seat"
+msgstr "&Paturēt sēdvietu"
+
+#: src/scoring.py:85
+msgctxt "@title:window"
+msgid "Select four players"
+msgstr "Izvēlēties četrus spēlētājus"
+
+#: src/scoring.py:360
+msgid "Move Exposed Tiles Here"
+msgstr "Pārvietot atklātos kauliņus šeit"
+
+#: src/scoring.py:361
+msgid "Move Concealed Tiles Here"
+msgstr "Pārvietot slēptos kauliņus šeit"
+
+#: src/scoring.py:673
+msgid "Please define four players in <interface>Settings|Players</interface>"
+msgstr ""
+"Lūdzu, definējiet četrus spēlētājus sadaļā <interface>Iestatījumi|Spēlētāji</"
+"interface>"
+
+#: src/scoringdialog.py:258
+msgid "Round/Hand"
+msgstr "Raunds/roka"
+
+#: src/scoringdialog.py:299 src/scoringdialog.py:834
+msgctxt "kajongg"
+msgid "Score"
+msgstr "Punkti"
+
+#: src/scoringdialog.py:299
+msgctxt "kajongg"
+msgid "Payments"
+msgstr "Maksājumi"
+
+#: src/scoringdialog.py:300
+msgctxt "kajongg"
+msgid "Balance"
+msgstr "Bilance"
+
+#: src/scoringdialog.py:300
+msgctxt "kajongg"
+msgid "Chart"
+msgstr "Diagramma"
+
+#: src/scoringdialog.py:410
+msgctxt "kajongg"
+msgid "Scores"
+msgstr "Punkti"
+
+#: src/scoringdialog.py:452
+msgctxt "kajongg"
+msgid "Used Rules"
+msgstr "Izmantotie noteikumi"
+
+#: src/scoringdialog.py:487
+msgid "Final scores for game <numid>%1</numid>"
+msgstr "Spēles <numid>%1</numid> galīgie punkti"
+
+#: src/scoringdialog.py:489
+msgid "Scores for game <numid>%1</numid>"
+msgstr "Spēles <numid>%1</numid> punkti"
+
+#: src/scoringdialog.py:569
+msgctxt "@title:window"
+msgid "Explain Scores"
+msgstr "Izskaidrot punktus"
+
+#: src/scoringdialog.py:585
+msgid "There is no active game"
+msgstr "Nav aktīvas spēles"
+
+#: src/scoringdialog.py:588
+msgid "%1"
+msgstr "%1"
+
+#: src/scoringdialog.py:602
+msgid "Manual score for %1: %2 points"
+msgstr "Manuālie punkti spēlētājam %1: %2 punkti"
+
+#: src/scoringdialog.py:689
+msgid "Penalty"
+msgstr "Sods"
+
+#: src/scoringdialog.py:692
+msgid "Offense:"
+msgstr "Pārkāpums:"
+
+#: src/scoringdialog.py:699
+msgid "Total Penalty"
+msgstr "Kopējais sods"
+
+#: src/scoringdialog.py:727
+msgid "&Execute"
+msgstr "&Izpildīt"
+
+#: src/scoringdialog.py:805
+msgctxt "penalty dialog, appears behind paying player combobox"
+msgid "pays %1 points"
+msgstr "maksā %1 punktus"
+
+#: src/scoringdialog.py:810
+msgctxt "penalty dialog, appears behind profiting player combobox"
+msgid "gets %1 points"
+msgstr "saņem %1 punktus"
+
+#: src/scoringdialog.py:821
+msgctxt "@title:window"
+msgid "Scoring for this Hand"
+msgstr "Šīs rokas punktu skaitīšana"
+
+#: src/scoringdialog.py:832
+msgctxt "kajongg"
+msgid "Player"
+msgstr "Spēlētājs"
+
+#: src/scoringdialog.py:833
+msgctxt "kajongg"
+msgid "Wind"
+msgstr "Vējš"
+
+#: src/scoringdialog.py:835
+msgid "Winner"
+msgstr "Uzvarētājs"
+
+#: src/scoringdialog.py:841
+msgctxt "kajongg"
+msgid "Draw"
+msgstr "Neizšķirts"
+
+#: src/scoringdialog.py:843
+msgid "&Penalties"
+msgstr "&Sodi"
+
+#: src/scoringdialog.py:845
+msgid "&Save Hand"
+msgstr "&Saglabāt roku"
+
+#: src/scoringdialog.py:867
+msgid "&Last Tile:"
+msgstr "&Pēdējais kauliņš:"
+
+#: src/scoringdialog.py:876
+msgid "L&ast Meld:"
+msgstr "Pē&dējā kombinācija:"
+
+#: src/server.py:122
+msgid "Wrong password"
+msgstr "Nepareiza parole"
+
+#: src/server.py:218
+msgid "table with id <numid>%1</numid> not found"
+msgstr "galds ar ID <numid>%1</numid> nav atrasts"
+
+#: src/server.py:366
+msgid "Player %1 has logged out"
+msgstr "Spēlētājs %1 ir izrakstījies"
+
+#: src/server.py:439
+msgid "the server will listen on SOCKET"
+msgstr "serveris klausīsies ligzdā SOCKET"
+
+#: src/server.py:443
+msgid "name of the database"
+msgstr "datubāzes nosaukums"
+
+#: src/server.py:447
+msgid "do not terminate local game server after last client disconnects"
+msgstr "nebeigt lokālā spēles servera darbu pēc pēdējā klienta atvienošanās"
+
+#: src/servertable.py:181
+msgid "You already joined this table"
+msgstr "Jūs jau pievienojāties šim galdam"
+
+#: src/servertable.py:183
+msgid "All seats are already taken"
+msgstr "Visas sēdvietas jau aizņemtas"
+
+#: src/servertable.py:188
+msgid "takes a seat"
+msgstr "apsēžas"
+
+#: src/servertable.py:196
+msgid "leaves the table"
+msgstr "atstāj galdu"
+
+#: src/servertable.py:242
+msgctxt "kajongg, name of robot player, to be translated"
+msgid "Robot 1"
+msgstr "Robots 1"
+
+#: src/servertable.py:245
+msgctxt "kajongg, name of robot player, to be translated"
+msgid "Robot 2"
+msgstr "Robots 2"
+
+#: src/servertable.py:246
+msgctxt "kajongg, name of robot player, to be translated"
+msgid "Robot 3"
+msgstr "Robots 3"
+
+#: src/servertable.py:302
+msgid "Only the initiator %1 can start this game, you are %2"
+msgstr "Šo spēli var sākt tikai iniciators %1, jūs esat %2"
+
+#: src/servertable.py:701
+msgid "Game <numid>%1</numid> is over!"
+msgstr "Spēle <numid>%1</numid> ir beigusies!"
+
+#: src/servertable.py:730
+msgid "%1 wrongly said %2 for meld %3"
+msgstr "%1 nepareizi teica %2 kombinācijai %3"
+
+#: src/servertable.py:735
+msgid "%1 wrongly said %2: claims to have concealed tiles %3 but only has %4"
+msgstr ""
+"%1 nepareizi teica %2: apgalvo, ka ir slēptie kauliņi %3, bet ir tikai %4"
+
+#: src/servertable.py:772
+msgid "declareKong:%1 wrongly said Kong for meld %2"
+msgstr "declareKong: %1 nepareizi teica Kong kombinācijai %2"
+
+#: src/servertable.py:821
+msgid "%1 claiming MahJongg: This is not a winning hand: %2"
+msgstr "%1 piesaka MahJongg: šī nav uzvaroša roka: %2"
+
+#: src/sound.py:70
+msgid "No voices will be heard because the program %1 is missing"
+msgstr "Balsis nebūs dzirdamas, jo trūkst programmas %1"
+
+#: src/sound.py:375
+msgid "cannot write <filename>%1</filename>: %2"
+msgstr "nevar rakstīt <filename>%1</filename>: %2"
+
+#: src/sound.py:378
+msgid "The voice files have changed, their checksum has changed."
+msgstr "Balss datnes ir mainījušās, to kontrolsumma ir mainījusies."
+
+#: src/sound.py:379
+msgid "Please reinstall kajongg or do, with sufficient permissions:"
+msgstr "Lūdzu, pārinstalējiet kajongg vai ar pietiekamām atļaujām izpildiet:"
+
+#: src/tables.py:65
+msgid "Table"
+msgstr "Galds"
+
+#: src/tables.py:69
+msgctxt "table status"
+msgid "Status"
+msgstr "Statuss"
+
+#: src/tables.py:70
+msgid "Ruleset"
+msgstr "Noteikumu kopa"
+
+#: src/tables.py:149
+msgid "Select a ruleset"
+msgstr "Izvēlieties noteikumu kopu"
+
+#: src/tables.py:186
+msgctxt "allocate a new table"
+msgid "&New"
+msgstr "&Jauns"
+
+#: src/tables.py:187 src/tables.py:331 src/tables.py:363
+msgid "Allocate a new table"
+msgstr "Piešķirt jaunu galdu"
+
+#: src/tables.py:193 src/tables.py:332 src/tables.py:364
+msgid "&Join"
+msgstr "&Pievienoties"
+
+#: src/tables.py:194 src/tables.py:333 src/tables.py:365
+msgid "Join a table"
+msgstr "Pievienoties galdam"
+
+#: src/tables.py:200
+msgid "&Leave"
+msgstr "&Atstāt"
+
+#: src/tables.py:201
+msgid "Leave a table"
+msgstr "Atstāt galdu"
+
+#: src/tables.py:207
+msgctxt "Kajongg-Ruleset"
+msgid "Compare"
+msgstr "Salīdzināt"
+
+#: src/tables.py:208
+msgid "Compare the rules of this table with my own rulesets"
+msgstr "Salīdzināt šī galda noteikumus ar manām noteikumu kopām"
+
+#: src/tables.py:214
+msgid "&Chat"
+msgstr "&Tērzēšana"
+
+#: src/tables.py:221
+msgid "&Start"
+msgstr "&Sākt"
+
+#: src/tables.py:222
+msgid "Start playing on a table. Empty seats will be taken by robot players."
+msgstr "Sākt spēlēt pie galda. Tukšās sēdvietas aizņems robotspēlētāji."
+
+#: src/tables.py:281
+msgid "opens a chat window"
+msgstr "atver tērzēšanas logu"
+
+#: src/tables.py:300
+msgid "Local Games with Ruleset %1"
+msgstr "Lokālās spēles ar noteikumu kopu %1"
+
+#: src/tables.py:304
+msgid "Tables at %1"
+msgstr "Galdi serverī %1"
+
+#: src/tables.py:357
+msgid "Start a new game"
+msgstr "Sākt jaunu spēli"
+
+#: src/tables.py:359
+msgctxt "resuming a local suspended game"
+msgid "&Resume"
+msgstr "&Atsākt"
+
+#: src/tables.py:361
+msgid "Resume the selected suspended game"
+msgstr "Atsākt izvēlēto apturēto spēli"
+
+#: src/tables.py:379
+msgid "Chat with others on this table"
+msgstr "Tērzēt ar citiem pie šī galda"
+
+#: src/tables.py:382
+msgid "For chatting with others on this table, please first take a seat"
+msgstr "Lai tērzētu ar citiem pie šī galda, vispirms apsēdieties"
+
+#: src/tile.py:277
+msgctxt "kajongg"
+msgid "hidden"
+msgstr "slēpts"
+
+#: src/tile.py:278
+msgctxt "kajongg"
+msgid "stone"
+msgstr "akmens"
+
+#: src/tile.py:279
+msgctxt "kajongg"
+msgid "bamboo"
+msgstr "bambuss"
+
+#: src/tile.py:280
+msgctxt "kajongg"
+msgid "character"
+msgstr "zīme"
+
+#: src/tile.py:281
+msgctxt "kajongg"
+msgid "wind"
+msgstr "vējš"
+
+#: src/tile.py:282
+msgctxt "kajongg"
+msgid "dragon"
+msgstr "pūķis"
+
+#: src/tile.py:283
+msgctxt "kajongg"
+msgid "flower"
+msgstr "zieds"
+
+#: src/tile.py:284
+msgctxt "kajongg"
+msgid "season"
+msgstr "gadalaiks"
+
+#: src/tile.py:290
+msgctxt "kajongg"
+msgid "tile"
+msgstr "kauliņš"
+
+#: src/tile.py:291
+msgctxt "kajongg"
+msgid "white"
+msgstr "baltais"
+
+#: src/tile.py:292
+msgctxt "kajongg"
+msgid "red"
+msgstr "sarkanais"
+
+#: src/tile.py:293
+msgctxt "kajongg"
+msgid "green"
+msgstr "zaļais"
+
+#: src/tile.py:294
+msgctxt "kajongg"
+msgid "East"
+msgstr "Austrumi"
+
+#: src/tile.py:295
+msgctxt "kajongg"
+msgid "South"
+msgstr "Dienvidi"
+
+#: src/tile.py:296
+msgctxt "kajongg"
+msgid "West"
+msgstr "Rietumi"
+
+#: src/tile.py:297
+msgctxt "kajongg"
+msgid "North"
+msgstr "Ziemeļi"
+
+#: src/tile.py:306
+msgid "East Wind"
+msgstr "Austrumu vējš"
+
+#: src/tile.py:307
+msgid "South Wind"
+msgstr "Dienvidu vējš"
+
+#: src/tile.py:308
+msgid "West Wind"
+msgstr "Rietumu vējš"
+
+#: src/tile.py:309
+msgid "North Wind"
+msgstr "Ziemeļu vējš"
+
+#: src/tile.py:311
+#, python-brace-format
+msgctxt "kajongg tile name"
+msgid "{group} {value}"
+msgstr "{group} {value}"
+
+#: src/tile.py:880
+msgctxt "kajongg meld type"
+msgid "Bonus"
+msgstr "Bonuss"
+
+#: src/tile.py:882
+msgctxt "kajongg meld type"
+msgid "&single"
+msgstr "&atsevišķs"
+
+#: src/tile.py:884
+msgctxt "kajongg meld type"
+msgid "&pair"
+msgstr "&pāris"
+
+#: src/tile.py:886
+msgctxt "kajongg meld type"
+msgid "&chow"
+msgstr "&chow"
+
+#: src/tile.py:888
+msgctxt "kajongg meld type"
+msgid "p&ung"
+msgstr "p&ung"
+
+#: src/tile.py:890
+msgctxt "kajongg meld type"
+msgid "c&laimed kong"
+msgstr "pieprasīts &kong"
+
+#: src/tile.py:892
+msgctxt "kajongg meld type"
+msgid "k&ong"
+msgstr "k&ong"
+
+#: src/tile.py:893
+msgctxt "kajongg meld type"
+msgid "rest of tiles"
+msgstr "pārējie kauliņi"
+
+#: src/tile.py:900
+msgctxt "kajongg meld state"
+msgid "Exposed"
+msgstr "Atklāts"
+
+#: src/tile.py:901
+msgctxt "kajongg meld state"
+msgid "Concealed"
+msgstr "Slēpts"
+
+#: src/tile.py:907
+#, python-brace-format
+msgctxt "kajongg meld name, do not translate parameter names"
+msgid "{state} {meldType} {name}"
+msgstr "{state} {meldType} {name}"
+
+#: src/tilesetselector.py:141
+msgctxt "TilesetSelector"
+msgid "Preview"
+msgstr "Priekšskatījums"
+
+#: src/tilesetselector.py:142
+msgctxt "TilesetSelector"
+msgid "Properties"
+msgstr "Īpašības"
+
+#: src/tilesetselector.py:143
+msgctxt "TilesetSelector"
+msgid "Author:"
+msgstr "Autors:"
+
+#: src/tilesetselector.py:144
+msgctxt "TilesetSelector"
+msgid "Contact:"
+msgstr "Kontakts:"
+
+#: src/tilesetselector.py:145
+msgctxt "TilesetSelector"
+msgid "Description:"
+msgstr "Apraksts:"
+
+#: src/user.py:94
+msgid ""
+"Your client has a version older than 4.9.0 but you need %1 for this server"
+msgstr ""
+"Jūsu klienta versija ir vecāka par 4.9.0, bet šim serverim vajadzīga %1"
+
+#: src/user.py:98
+msgid "Your client has version %1 but you need %2 for this server"
+msgstr "Jūsu klienta versija ir %1, bet šim serverim vajadzīga %2"
