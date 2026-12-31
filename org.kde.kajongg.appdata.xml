@@ -29,6 +29,7 @@
   <name xml:lang="it">Kajongg</name>
   <name xml:lang="ka">Kajongg</name>
   <name xml:lang="ko">Kajongg</name>
+  <name xml:lang="lv">Kajongg</name>
   <name xml:lang="nl">Kajongg</name>
   <name xml:lang="nn">Kajongg</name>
   <name xml:lang="pl">Kajongg</name>
@@ -67,6 +68,7 @@
   <summary xml:lang="it">Gioco delle tessere Mahjong dalla Cina</summary>
   <summary xml:lang="ka">Mahjong ფილების თამაში ჩინეთიდან</summary>
   <summary xml:lang="ko">중국식 마작 게임</summary>
+  <summary xml:lang="lv">Ķīniešu Mahjong kauliņu spēle</summary>
   <summary xml:lang="nl">Spel met Mahjong stenen uit China</summary>
   <summary xml:lang="nn">Mahjongg-brettspel frå Kina</summary>
   <summary xml:lang="pl">Gra przy użyciu Mahjong z Chin</summary>
@@ -112,6 +114,7 @@
     <p xml:lang="it">Kajongg è l'antico gioco cinese da tavolo per quattro giocatori. Kajongg può essere usato in due modi differenti: conteggio dei punti di una partita manuale, in cui giochi come al solito ma utilizzi Kajongg per contare e registrare i punti. Oppure puoi usarlo per giocare contro una qualsiasi combinazione di persone e computer.</p>
     <p xml:lang="ka">Kajongg უძველესი ჩინური სამაგიდო თამაშია, 4 კაცისთვის. Kajongg შეგიძლიათ, ორნაირად ითამაშოთ. გაასწრობანა მორგებულ თამაშში, სადაც თქვენ, როგორც ყოველთვის, ისე თამაშობთ და Kajongg-ს მხოლოდ ქულების დასათვლელად და სანიშნებისთვის იყენებთ, ან იყენებთ Kajongg-ს, რომ ითამაშოთ ნებისმიერი კომბინაციით ადამიანის თუ კომპიუტერის მოთამაშეების წინააღმდეგ.</p>
     <p xml:lang="ko">Kajongg은 4인용 고대 중국식 보드 게임입니다. 현실 세계의 게임의 점수를 관리하거나, 사람이나 컴퓨터 플레이어로 게임을 즐길 수 있습니다.</p>
+    <p xml:lang="lv">Kajongg ir sena ķīniešu galda spēle 4 spēlētājiem. Kajongg var izmantot divos veidos: punktu skaitīšanai manuālā spēlē, kurā spēlējat kā parasti un izmantojat Kajongg punktu aprēķinam un uzskaitei, vai arī spēlēšanai pret jebkuru citu cilvēku vai datora spēlētāju kombināciju.</p>
     <p xml:lang="nl">Kajongg is het oude Chinese bordspel voor 4 spelers. Kajongg kan op twee verschillende manieren worden gebruikt: de score bijhouden van een handmatig spel waar u speelt zoals u gewend bent en u gebruikt Kajongg voor het berekenen van de scores en voor bijhouden van de boeken. Of u kunt Kajongg gebruiken om tegen elke combinatie van andere menselijke spelers of computerspelers te spelen.</p>
     <p xml:lang="nn">Kajongg er det klassiske, kinesiske brettspelet Mahjong for fire spelarar. Du kan spela på to måtar: 2) vanleg speling mot menneske og/eller datamotstandarar, eller 2) poengteljing for eit manuelt parti, der du spelar som vanleg og brukar Kajongg for å rekna ut poenga.</p>
     <p xml:lang="pl">Kajongg jest starożytną, chińską grą planszową dla 4 graczy. Kajongg można używać na dwa różne sposoby: Punktacja ręcznej gry, gdzie grasz jak zwykle i używasz Kajongg do obliczania punktów. Można też użyć Kajongg do grania przeciwko dowolnej kombinacji innych graczy ludzkich lub sterowanych przez komputer.</p>
@@ -158,6 +161,7 @@
       <caption xml:lang="it">Giocare con Kajongg</caption>
       <caption xml:lang="ka">Kajongg-ის თამაში</caption>
       <caption xml:lang="ko">Kajongg 플레이</caption>
+      <caption xml:lang="lv">Spēlē Kajongg</caption>
       <caption xml:lang="nl">Kajongg spelen</caption>
       <caption xml:lang="nn">Spelar Kajongg</caption>
       <caption xml:lang="pl">Granie w Kajongg</caption>
